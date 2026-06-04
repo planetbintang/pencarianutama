@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Digital Media Indonesia - Pencarian Utama Portal Mewah & Elegan">
+    <meta name="keywords" content="digital, media, indonesia, pencarian, portal, mewah, elegan">
+    <meta name="author" content="Digital Media Indonesia">
+    <title>Digital Media Indonesia | Pencarian Utama</title>
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="assets/css/main.css" as="style">
+    <link rel="preload" href="assets/js/core.js" as="script">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/typography.css">
+    <link rel="stylesheet" href="assets/css/utilities.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+    <link rel="stylesheet" href="assets/css/navigation.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Digital Media Indonesia | Pencarian Utama">
+    <meta property="og:description" content="Portal Digital Mewah & Elegan untuk Indonesia">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    <meta property="og:url" content="https://digitalmediaindonesia.github.io/pencarianutama/">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Digital Media Indonesia | Pencarian Utama">
+    <meta name="twitter:description" content="Portal Digital Mewah & Elegan untuk Indonesia">
+    <meta name="twitter:image" content="assets/images/twitter-card.jpg">
+</head>
+<body class="home-page loaded">
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loader-container">
+            <div class="logo-loader">
+                <svg class="logo-spinner" viewBox="0 0 100 100" width="80" height="80">
+                    <circle class="spinner-circle" cx="50" cy="50" r="45" fill="none" stroke-width="6"/>
+                    <path class="spinner-path" d="M50 10 A40 40 0 0 1 90 50" fill="none" stroke-width="6"/>
+                </svg>
+            </div>
+            <div class="loading-text">Memuat Pengalaman Mewah...</div>
+            <div class="loading-progress">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="main-header" id="main-header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <div class="contact-info">
+                        <span class="info-item">
+                            <svg class="icon" width="16" height="16" viewBox="0 0 24 24">
+                                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                            info@digitalmediaindonesia.com
+                        </span>
+                        <span class="info-item">
+                            <svg class="icon" width="16" height="16" viewBox="0 0 24 24">
+                                <path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                            </svg>
+                            +62 21 5555 8888
+                        </span>
+                    </div>
+                    <div class="top-actions">
+                        <a href="login.html" class="btn-link">Masuk</a>
+                        <a href="register.html" class="btn-primary btn-sm">Daftar</a>
+                        <div class="language-switcher">
+                            <button class="lang-btn" data-dropdown="lang">
+                                <img src="assets/images/flag-id.svg" alt="Indonesia" width="20">
+                                <span>ID</span>
+                                <svg class="arrow" width="12" height="12" viewBox="0 0 24 24">
+                                    <path d="M7 10l5 5 5-5z"/>
+                                </svg>
+                            </button>
+                            <div class="dropdown-menu" id="lang-dropdown">
+                                <a href="#" class="dropdown-item active">Bahasa Indonesia</a>
+                                <a href="#" class="dropdown-item">English</a>
+                                <a href="#" class="dropdown-item">中文</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="header-main">
+            <div class="container">
+                <div class="header-main-content">
+                    <div class="logo">
+                        <a href="index.html" class="logo-link">
+                            <img src="assets/images/logo.svg" alt="Digital Media Indonesia" class="logo-img">
+                            <div class="logo-text">
+                                <span class="logo-title">Digital Media</span>
+                                <span class="logo-subtitle">Indonesia</span>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <nav class="main-navigation" id="main-nav">
+                        <ul class="nav-menu">
+                            <li class="nav-item has-dropdown">
+                                <a href="beranda.html" class="nav-link active">
+                                    <span>Beranda</span>
+                                    <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24">
+                                        <path d="M7 10l5 5 5-5z"/>
+                                    </svg>
+                                </a>
+                                <div class="dropdown-mega">
+                                    <div class="mega-container">
+                                        <div class="mega-column">
+                                            <h4 class="mega-title">Utama</h4>
+                                            <ul class="mega-links">
+                                                <li><a href="beranda.html">Beranda</a></li>
+                                                <li><a href="tentang.html">Tentang Kami</a></li>
+                                                <li><a href="visi-misi.html">Visi & Misi</a></li>
+                                                <li><a href="tim.html">Tim Kami</a></li>
+                                                <li><a href="karir.html">Karir</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="mega-column">
+                                            <h4 class="mega-title">Layanan</h4>
+                                            <ul class="mega-links">
+                                                <li><a href="layanan-digital.html">Solusi Digital</a></li>
+                                                <li><a href="cloud-computing.html">Cloud Computing</a></li>
+                                                <li><a href="ai-solutions.html">AI Solutions</a></li>
+                                                <li><a href="analytics.html">Analytics</a></li>
+                                                <li><a href="security.html">Keamanan</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="mega-column">
+                                            <h4 class="mega-title">Produk</h4>
+                                            <ul class="mega-links">
+                                                <li><a href="produk-enterprise.html">Enterprise</a></li>
+                                                <li><a href="produk-business.html">Business</a></li>
+                                                <li><a href="produk-startup.html">Startup</a></li>
+                                                <li><a href="produk-personal.html">Personal</a></li>
+                                                <li><a href="produk-custom.html">Custom</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="mega-column mega-featured">
+                                            <div class="featured-box">
+                                                <h4>Platform Terbaru</h4>
+                                                <p>Temukan solusi digital terkini untuk bisnis Anda</p>
+                                                <a href="platform.html" class="btn-primary">Jelajahi</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            
+                            <li class="nav-item has-dropdown">
+                                <a href="solusi.html" class="nav-link">
+                                    <span>Solusi</span>
+                                    <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24">
+                                        <path d="M7 10l5 5 5-5z"/>
+                                    </svg>
+                                </a>
+                                <div class="dropdown-menu">
+                                    <a href="solusi-enterprise.html" class="dropdown-item">Enterprise Solution</a>
+                                    <a href="solusi-sme.html" class="dropdown-item">UKM Solution</a>
+                                    <a href="solusi-startup.html" class="dropdown-item">Startup Package</a>
+                                    <a href="solusi-government.html" class="dropdown-item">Government</a>
+                                    <a href="solusi-education.html" class="dropdown-item">Education</a>
+                                    <a href="solusi-healthcare.html" class="dropdown-item">Healthcare</a>
+                                    <a href="solusi-retail.html" class="dropdown-item">Retail</a>
+                                    <a href="solusi-finance.html" class="dropdown-item">Finance</a>
+                                </div>
+                            </li>
+                            
+                            <li class="nav-item has-dropdown">
+                                <a href="produk.html" class="nav-link">
+                                    <span>Produk</span>
+                                    <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24">
+                                        <path d="M7 10l5 5 5-5z"/>
+                                    </svg>
+                                </a>
+                                <div class="dropdown-menu">
+                                    <a href="cloud-platform.html" class="dropdown-item">Cloud Platform</a>
+                                    <a href="ai-studio.html" class="dropdown-item">AI Studio</a>
+                                    <a href="analytics-pro.html" class="dropdown-item">Analytics Pro</a>
+                                    <a href="security-suite.html" class="dropdown-item">Security Suite</a>
+                                    <a href="dev-tools.html" class="dropdown-item">Developer Tools</a>
+                                    <a href="api-management.html" class="dropdown-item">API Management</a>
+                                    <a href="data-warehouse.html" class="dropdown-item">Data Warehouse</a>
+                                    <a href="iot-platform.html" class="dropdown-item">IoT Platform</a>
+                                </div>
+                            </li>
+                            
+                            <li class="nav-item has-dropdown">
+                                <a href="resources.html" class="nav-link">
+                                    <span>Sumber Daya</span>
+                                    <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24">
+                                        <path d="M7 10l5 5 5-5z"/>
+                                    </svg>
+                                </a>
+                                <div class="dropdown-menu">
+                                    <a href="documentation.html" class="dropdown-item">Dokumentasi</a>
+                                    <a href="tutorials.html" class="dropdown-item">Tutorial</a>
+                                    <a href="webinars.html" class="dropdown-item">Webinar</a>
+                                    <a href="whitepapers.html" class="dropdown-item">Whitepapers</a>
+                                    <a href="case-studies.html" class="dropdown-item">Case Studies</a>
+                                    <a href="blog.html" class="dropdown-item">Blog</a>
+                                    <a href="faq.html" class="dropdown-item">FAQ</a>
+                                    <a href="support.html" class="dropdown-item">Support</a>
+                                </div>
+                            </li>
+                            
+                            <li class="nav-item has-dropdown">
+                                <a href="pricing.html" class="nav-link">
+                                    <span>Harga</span>
+                                    <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24">
+                                        <path d="M7 10l5 5 5-5z"/>
+                                    </svg>
+                                </a>
+                                <div class="dropdown-menu">
+                                    <a href="pricing-personal.html" class="dropdown-item">Personal</a>
+                                    <a href="pricing-business.html" class="dropdown-item">Business</a>
+                                    <a href="pricing-enterprise.html" class="dropdown-item">Enterprise</a>
+                                    <a href="pricing-custom.html" class="dropdown-item">Custom</a>
+                                    <a href="calculator.html" class="dropdown-item">Kalkulator</a>
+                                    <a href="comparison.html" class="dropdown-item">Perbandingan</a>
+                                </div>
+                            </li>
+                            
+                            <li class="nav-item has-dropdown">
+                                <a href="partners.html" class="nav-link">
+                                    <span>Mitra</span>
+                                    <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24">
+                                        <path d="M7 10l5 5 5-5z"/>
+                                    </svg>
+                                </a>
+                                <div class="dropdown-menu">
+                                    <a href="partner-program.html" class="dropdown-item">Program Mitra</a>
+                                    <a href="resellers.html" class="dropdown-item">Reseller</a>
+                                    <a href="technology-partners.html" class="dropdown-item">Technology Partners</a>
+                                    <a href="consulting-partners.html" class="dropdown-item">Consulting Partners</a>
+                                    <a href="success-stories.html" class="dropdown-item">Success Stories</a>
+                                </div>
+                            </li>
+                            
+                            <li class="nav-item has-dropdown">
+                                <a href="company.html" class="nav-link">
+                                    <span>Perusahaan</span>
+                                    <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24">
+                                        <path d="M7 10l5 5 5-5z"/>
+                                    </svg>
+                                </a>
+                                <div class="dropdown-menu">
+                                    <a href="about.html" class="dropdown-item">Tentang Kami</a>
+                                    <a href="leadership.html" class="dropdown-item">Kepemimpinan</a>
+                                    <a href="investors.html" class="dropdown-item">Investor</a>
+                                    <a href="press.html" class="dropdown-item">Press Room</a>
+                                    <a href="awards.html" class="dropdown-item">Penghargaan</a>
+                                    <a href="sustainability.html" class="dropdown-item">Keberlanjutan</a>
+                                    <a href="contact.html" class="dropdown-item">Kontak</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </nav>
+                    
+                    <div class="header-actions">
+                        <div class="search-box">
+                            <button class="search-toggle" aria-label="Search">
+                                <svg width="20" height="20" viewBox="0 0 24 24">
+                                    <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                                </svg>
+                            </button>
+                            <div class="search-panel">
+                                <input type="text" class="search-input" placeholder="Cari...">
+                                <button class="search-submit">
+                                    <svg width="20" height="20" viewBox="0 0 24 24">
+                                        <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <button class="mobile-menu-toggle" aria-label="Menu">
+                            <span class="hamburger"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <img src="assets/images/logo.svg" alt="Logo" class="mobile-logo">
+            <button class="mobile-menu-close" aria-label="Close Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24">
+                    <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+                </svg>
+            </button>
+        </div>
+        <div class="mobile-menu-content">
+            <!-- Mobile menu items will be populated by JS -->
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-background">
+                <div class="hero-gradient"></div>
+                <div class="hero-particles" id="particles"></div>
+                <video class="hero-video" autoplay muted loop playsinline>
+                    <source src="assets/videos/hero-bg.mp4" type="video/mp4">
+                </video>
+            </div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge animate-fade-in">
+                        <span class="badge-icon">✨</span>
+                        <span>Platform Digital Terdepan di Indonesia</span>
+                    </div>
+                    
+                    <h1 class="hero-title animate-slide-up">
+                        <span class="title-line">Transformasi Digital</span>
+                        <span class="title-line highlight">Tanpa Batas</span>
+                    </h1>
+                    
+                    <p class="hero-description animate-slide-up delay-1">
+                        Solusi cloud computing, artificial intelligence, dan analitik data terintegrasi 
+                        untuk mempercepat pertumbuhan bisnis Anda di era digital.
+                    </p>
+                    
+                    <div class="hero-actions animate-slide-up delay-2">
+                        <a href="mulai.html" class="btn-primary btn-lg">
+                            <span>Mulai Sekarang</span>
+                            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24">
+                                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                            </svg>
+                        </a>
+                        <a href="demo.html" class="btn-secondary btn-lg">
+                            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <span>Lihat Demo</span>
+                        </a>
+                    </div>
+                    
+                    <div class="hero-stats animate-fade-in delay-3">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="10000">0</div>
+                            <div class="stat-label">Pelanggan Aktif</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="99">0</div>
+                            <div class="stat-suffix">.9%</div>
+                            <div class="stat-label">Uptime SLA</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="50">0</div>
+                            <div class="stat-suffix">+</div>
+                            <div class="stat-label">Negara</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="24">0</div>
+                            <div class="stat-suffix">/7</div>
+                            <div class="stat-label">Support</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-scroll-indicator">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <span>Gulir ke bawah</span>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Fitur Unggulan</div>
+                    <h2 class="section-title">Teknologi Canggih untuk Bisnis Modern</h2>
+                    <p class="section-description">
+                        Platform kami dilengkapi dengan fitur-fitur terkini yang dirancang 
+                        untuk meningkatkan efisiensi dan produktivitas bisnis Anda.
+                    </p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card" data-aos="fade-up">
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24">
+                                    <path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Cloud Infrastructure</h3>
+                        <p class="feature-description">
+                            Infrastruktur cloud yang scalable dan reliable dengan jaminan uptime 99.9%
+                        </p>
+                        <ul class="feature-list">
+                            <li>Auto Scaling</li>
+                            <li>Load Balancing</li>
+                            <li>Multi-Region</li>
+                        </ul>
+                        <a href="cloud.html" class="feature-link">
+                            Pelajari Lebih Lanjut
+                            <svg width="16" height="16" viewBox="0 0 24 24">
+                                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                            </svg>
+                        </a>
+                    </div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24">
+                                    <path d="M21 10.12h-6.78l2.74-2.82c-2.73-2.7-7.15-2.8-9.88-.1-2.73 2.71-2.73 7.08 0 9.79 2.73 2.71 7.15 2.71 9.88 0C18.32 15.65 19 14.08 19 12.1h2c0 1.98-.88 4.55-2.64 6.29-3.51 3.48-9.21 3.48-12.72 0-3.5-3.47-3.53-9.11-.02-12.58s9.14-3.47 12.65 0L21 3v7.12zM12.5 8v4.25l3.5 2.08-.72 1.21L11 13V8h1.5z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <h3 class="feature-title">AI & Machine Learning</h3>
+                        <p class="feature-description">
+                            Kecerdasan buatan untuk otomatisasi dan insights bisnis yang lebih dalam
+                        </p>
+                        <ul class="feature-list">
+                            <li>Predictive Analytics</li>
+                            <li>Natural Language Processing</li>
+                            <li>Computer Vision</li>
+                        </ul>
+                        <a href="ai.html" class="feature-link">
+                            Pelajari Lebih Lanjut
+                            <svg width="16" height="16" viewBox="0 0 24 24">
+                                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                            </svg>
+                        </a>
+                    </div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24">
+                                    <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Advanced Analytics</h3>
+                        <p class="feature-description">
+                            Dashboard analitik real-time untuk monitoring performa bisnis
+                        </p>
+                        <ul class="feature-list">
+                            <li>Real-time Dashboards</li>
+                            <li>Custom Reports</li>
+                            <li>Data Visualization</li>
+                        </ul>
+                        <a href="analytics.html" class="feature-link">
+                            Pelajari Lebih Lanjut
+                            <svg width="16" height="16" viewBox="0 0 24 24">
+                                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                            </svg>
+                        </a>
+                    </div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24">
+                                    <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Enterprise Security</h3>
+                        <p class="feature-description">
+                            Keamanan tingkat enterprise dengan enkripsi end-to-end
+                        </p>
+                        <ul class="feature-list">
+                            <li>DDoS Protection</li>
+                            <li>SSL/TLS Encryption</li>
+                            <li>Compliance Certified</li>
+                        </ul>
+                        <a href="security.html" class="feature-link">
+                            Pelajari Lebih Lanjut
+                            <svg width="16" height="16" viewBox="0 0 24 24">
+                                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products-section section-padding bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Produk Kami</div>
+                    <h2 class="section-title">Solusi Lengkap untuk Setiap Kebutuhan</h2>
+                    <p class="section-description">
+                        Pilih paket yang sesuai dengan skala dan kebutuhan bisnis Anda
+                    </p>
+                </div>
+                
+                <div class="products-tabs">
+                    <div class="tabs-navigation">
+                        <button class="tab-btn active" data-tab="all">Semua</button>
+                        <button class="tab-btn" data-tab="cloud">Cloud</button>
+                        <button class="tab-btn" data-tab="ai">AI</button>
+                        <button class="tab-btn" data-tab="analytics">Analytics</button>
+                        <button class="tab-btn" data-tab="security">Security</button>
+                    </div>
+                    
+                    <div class="products-grid">
+                        <div class="product-card" data-category="cloud">
+                            <div class="product-badge">Popular</div>
+                            <div class="product-image">
+                                <img src="assets/images/product-cloud.svg" alt="Cloud Platform">
+                            </div>
+                            <div class="product-content">
+                                <h3 class="product-title">Cloud Platform Pro</h3>
+                                <p class="product-description">
+                                    Platform cloud lengkap dengan auto-scaling dan high availability
+                                </p>
+                                <div class="product-features">
+                                    <span class="feature-tag">99.9% Uptime</span>
+                                    <span class="feature-tag">Auto Scale</span>
+                                    <span class="feature-tag">Global CDN</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="price-currency">Rp</span>
+                                    <span class="price-amount">499.000</span>
+                                    <span class="price-period">/bulan</span>
+                                </div>
+                                <a href="produk-cloud.html" class="btn-primary btn-block">Detail Produk</a>
+                            </div>
+                        </div>
+                        
+                        <div class="product-card" data-category="ai">
+                            <div class="product-badge new">Baru</div>
+                            <div class="product-image">
+                                <img src="assets/images/product-ai.svg" alt="AI Studio">
+                            </div>
+                            <div class="product-content">
+                                <h3 class="product-title">AI Studio Enterprise</h3>
+                                <p class="product-description">
+                                    Studio AI lengkap untuk pengembangan model machine learning
+                                </p>
+                                <div class="product-features">
+                                    <span class="feature-tag">Pre-trained Models</span>
+                                    <span class="feature-tag">Custom Training</span>
+                                    <span class="feature-tag">API Access</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="price-currency">Rp</span>
+                                    <span class="price-amount">999.000</span>
+                                    <span class="price-period">/bulan</span>
+                                </div>
+                                <a href="produk-ai.html" class="btn-primary btn-block">Detail Produk</a>
+                            </div>
+                        </div>
+                        
+                        <div class="product-card" data-category="analytics">
+                            <div class="product-image">
+                                <img src="assets/images/product-analytics.svg" alt="Analytics Pro">
+                            </div>
+                            <div class="product-content">
+                                <h3 class="product-title">Analytics Pro</h3>
+                                <p class="product-description">
+                                    Platform analitik advanced dengan real-time dashboard
+                                </p>
+                                <div class="product-features">
+                                    <span class="feature-tag">Real-time Data</span>
+                                    <span class="feature-tag">Custom Reports</span>
+                                    <span class="feature-tag">ML Insights</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="price-currency">Rp</span>
+                                    <span class="price-amount">299.000</span>
+                                    <span class="price-period">/bulan</span>
+                                </div>
+                                <a href="produk-analytics.html" class="btn-primary btn-block">Detail Produk</a>
+                            </div>
+                        </div>
+                        
+                        <div class="product-card" data-category="security">
+                            <div class="product-image">
+                                <img src="assets/images/product-security.svg" alt="Security Suite">
+                            </div>
+                            <div class="product-content">
+                                <h3 class="product-title">Security Suite</h3>
+                                <p class="product-description">
+                                    Paket keamanan komprehensif untuk proteksi maksimal
+                                </p>
+                                <div class="product-features">
+                                    <span class="feature-tag">DDoS Protection</span>
+                                    <span class="feature-tag">WAF</span>
+                                    <span class="feature-tag">24/7 Monitoring</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="price-currency">Rp</span>
+                                    <span class="price-amount">599.000</span>
+                                    <span class="price-period">/bulan</span>
+                                </div>
+                                <a href="produk-security.html" class="btn-primary btn-block">Detail Produk</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Testimoni</div>
+                    <h2 class="section-title">Apa Kata Mereka</h2>
+                    <p class="section-description">
+                        Dengar langsung dari pelanggan yang telah merasakan manfaat platform kami
+                    </p>
+                </div>
+                
+                <div class="testimonials-slider">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                        </div>
+                        <blockquote class="testimonial-text">
+                            "Platform ini telah mengubah cara kami beroperasi. Efisiensi meningkat 300% 
+                            dalam 3 bulan pertama penggunaan."
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <img src="assets/images/avatar-1.jpg" alt="Budi Santoso" class="author-avatar">
+                            <div class="author-info">
+                                <div class="author-name">Budi Santoso</div>
+                                <div class="author-title">CEO, Tech Startup Indonesia</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                        </div>
+                        <blockquote class="testimonial-text">
+                            "Dukungan teknis yang luar biasa dan fitur AI yang sangat membantu 
+                            dalam pengambilan keputusan bisnis."
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <img src="assets/images/avatar-2.jpg" alt="Siti Rahma" class="author-avatar">
+                            <div class="author-info">
+                                <div class="author-name">Siti Rahma</div>
+                                <div class="author-title">CTO, E-commerce Nusantara</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                        </div>
+                        <blockquote class="testimonial-text">
+                            "Infrastruktur cloud yang stabil dan aman. Sangat cocok untuk enterprise 
+                            dengan kebutuhan tinggi."
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <img src="assets/images/avatar-3.jpg" alt="Ahmad Wijaya" class="author-avatar">
+                            <div class="author-info">
+                                <div class="author-name">Ahmad Wijaya</div>
+                                <div class="author-title">IT Director, Bank Digital</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section section-padding">
+            <div class="container">
+                <div class="cta-box">
+                    <div class="cta-content">
+                        <h2 class="cta-title">Siap Memulai Transformasi Digital?</h2>
+                        <p class="cta-description">
+                            Bergabunglah dengan ribuan bisnis yang telah sukses bertransformasi 
+                            bersama Digital Media Indonesia.
+                        </p>
+                        <div class="cta-actions">
+                            <a href="register.html" class="btn-primary btn-lg">Mulai Gratis</a>
+                            <a href="contact.html" class="btn-outline-white btn-lg">Hubungi Sales</a>
+                        </div>
+                    </div>
+                    <div class="cta-image">
+                        <img src="assets/images/cta-illustration.svg" alt="Digital Transformation">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-column">
+                        <div class="footer-logo">
+                            <img src="assets/images/logo-white.svg" alt="Digital Media Indonesia">
+                        </div>
+                        <p class="footer-description">
+                            Platform digital terdepan di Indonesia untuk transformasi bisnis 
+                            di era modern.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Facebook">
+                                <svg width="20" height="20" viewBox="0 0 24 24">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <svg width="20" height="20" viewBox="0 0 24 24">
+                                    <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <svg width="20" height="20" viewBox="0 0 24 24">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                    <rect x="2" y="9" width="4" height="12"/>
+                                    <circle cx="4" cy="4" r="2"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <svg width="20" height="20" viewBox="0 0 24 24">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-title">Produk</h4>
+                        <ul class="footer-links">
+                            <li><a href="cloud-platform.html">Cloud Platform</a></li>
+                            <li><a href="ai-studio.html">AI Studio</a></li>
+                            <li><a href="analytics-pro.html">Analytics Pro</a></li>
+                            <li><a href="security-suite.html">Security Suite</a></li>
+                            <li><a href="api-management.html">API Management</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-title">Solusi</h4>
+                        <ul class="footer-links">
+                            <li><a href="enterprise.html">Enterprise</a></li>
+                            <li><a href="sme.html">UKM</a></li>
+                            <li><a href="startup.html">Startup</a></li>
+                            <li><a href="government.html">Pemerintah</a></li>
+                            <li><a href="education.html">Pendidikan</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-title">Sumber Daya</h4>
+                        <ul class="footer-links">
+                            <li><a href="docs.html">Dokumentasi</a></li>
+                            <li><a href="tutorials.html">Tutorial</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="webinars.html">Webinar</a></li>
+                            <li><a href="support.html">Support</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-title">Perusahaan</h4>
+                        <ul class="footer-links">
+                            <li><a href="about.html">Tentang Kami</a></li>
+                            <li><a href="careers.html">Karir</a></li>
+                            <li><a href="press.html">Press</a></li>
+                            <li><a href="contact.html">Kontak</a></li>
+                            <li><a href="partners.html">Mitra</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">
+                        &copy; 2024 Digital Media Indonesia. All rights reserved.
+                    </p>
+                    <div class="footer-legal">
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="terms.html">Terms of Service</a>
+                        <a href="cookies.html">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24">
+            <path d="M12 4l-8 8h6v8h4v-8h6z"/>
+        </svg>
+    </button>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chat-widget">
+        <button class="chat-toggle" id="chat-toggle" aria-label="Open Chat">
+            <svg width="24" height="24" viewBox="0 0 24 24">
+                <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/>
+            </svg>
+        </button>
+        <div class="chat-panel" id="chat-panel">
+            <div class="chat-header">
+                <h4>Chat Support</h4>
+                <button class="chat-close" aria-label="Close Chat">
+                    <svg width="20" height="20" viewBox="0 0 24 24">
+                        <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot">
+                    <div class="message-content">
+                        Halo! Ada yang bisa kami bantu?
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Ketik pesan..." id="chat-input-field">
+                <button class="send-btn" id="chat-send">
+                    <svg width="20" height="20" viewBox="0 0 24 24">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/core.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/navigation.js"></script>
+    <script src="assets/js/slider.js"></script>
+    <script src="assets/js/search.js"></script>
+    <script src="assets/js/chat.js"></script>
+    <script src="assets/js/analytics.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

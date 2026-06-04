@@ -1,55 +1,104 @@
-```php
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+```
+# Cache directories
+pencariutama-kernel/cache/
 
-# Dependencies
-vendor/
-node_modules/
-composer.lock
+# Index files
+pencariutama-kernel/core/index/*.ind
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
+# Query cache files
+pencariutama-kernel/cache/query/*.ind
+pencariutama-kernel/cache/query/*.ea
+pencariutama-kernel/cache/query/*.ae
+pencariutama-kernel/cache/query/*.ia
+pencariutama-kernel/cache/query/*.eis
+pencariutama-kernel/cache/query/*.one
 
-# Environment
-.env
-.env.local
-.env.*
+# Result cache files
+pencariutama-kernel/cache/result/*.ind
+pencariutama-kernel/cache/result/*.ea
+pencariutama-kernel/cache/result/*.ae
+pencariutama-kernel/cache/result/*.ia
+pencariutama-kernel/cache/result/*.eis
+pencariutama-kernel/cache/result/*.one
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Session cache files
+pencariutama-kernel/cache/session/*.ind
+pencariutama-kernel/cache/session/*.ea
+pencariutama-kernel/cache/session/*.ae
+pencariutama-kernel/cache/session/*.ia
+pencariutama-kernel/cache/session/*.eis
+pencariutama-kernel/cache/session/*.one
 
-# PHP specific
-*.php~
-phpunit.xml
-phpunit.xml.dist
-.coverage
-coverage/
-htmlcov/
+# Engine files
+pencariutama-kernel/core/engine/*.ind
+pencariutama-kernel/core/engine/*.ea
+pencariutama-kernel/core/engine/*.ae
+pencariutama-kernel/core/engine/*.ia
+pencariutama-kernel/core/engine/*.eis
+pencariutama-kernel/core/engine/*.one
 
-# Backup and cache
-.backup*
-*.bak
-*.cache
-.cache/
-*.tmp
+# Index files (additional)
+pencariutama-kernel/core/index/*.ind
+pencariutama-kernel/core/index/*.ea
+pencariutama-kernel/core/index/*.ae
+pencariutama-kernel/core/index/*.ia
+pencariutama-kernel/core/index/*.eis
+pencariutama-kernel/core/index/*.one
 
-# OS generated files
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-.directory
-*.nib
+# Ranking files
+pencariutama-kernel/core/ranking/*.ind
+pencariutama-kernel/core/ranking/*.ea
+pencariutama-kernel/core/ranking/*.ae
+pencariutama-kernel/core/ranking/*.ia
+pencariutama-kernel/core/ranking/*.eis
+pencariutama-kernel/core/ranking/*.one
+
+# Parser files
+pencariutama-kernel/modules/parser/*.ind
+pencariutama-kernel/modules/parser/*.ea
+pencariutama-kernel/modules/parser/*.ae
+pencariutama-kernel/modules/parser/*.ia
+pencariutama-kernel/modules/parser/*.eis
+pencariutama-kernel/modules/parser/*.one
+
+# Security files
+pencariutama-kernel/modules/security/*.ind
+pencariutama-kernel/modules/security/*.ea
+pencariutama-kernel/modules/security/*.ae
+pencariutama-kernel/modules/security/*.ia
+pencariutama-kernel/modules/security/*.eis
+pencariutama-kernel/modules/security/*.one
+
+# GC files
+pencariutama-kernel/runtime/gc/*.ind
+pencariutama-kernel/runtime/gc/*.ea
+pencariutama-kernel/runtime/gc/*.ae
+pencariutama-kernel/runtime/gc/*.ia
+pencariutama-kernel/runtime/gc/*.eis
+pencariutama-kernel/runtime/gc/*.one
+
+# Memory files
+pencariutama-kernel/runtime/memory/*.ind
+pencariutama-kernel/runtime/memory/*.ea
+pencariutama-kernel/runtime/memory/*.ae
+pencariutama-kernel/runtime/memory/*.ia
+pencariutama-kernel/runtime/memory/*.eis
+pencariutama-kernel/runtime/memory/*.one
+
+# Scheduler files
+pencariutama-kernel/runtime/scheduler/*.ind
+pencariutama-kernel/runtime/scheduler/*.ea
+pencariutama-kernel/runtime/scheduler/*.ae
+pencariutama-kernel/runtime/scheduler/*.ia
+pencariutama-kernel/runtime/scheduler/*.eis
+pencariutama-kernel/runtime/scheduler/*.one
+
+# VM files
+pencariutama-kernel/runtime/vm/*.ind
+pencariutama-kernel/runtime/vm/*.ea
+pencariutama-kernel/runtime/vm/*.ae
+pencariutama-kernel/runtime/vm/*.ia
+pencariutama-kernel/runtime/vm/*.eis
+pencariutama-kernel/runtime/vm/*.one
+
 ```

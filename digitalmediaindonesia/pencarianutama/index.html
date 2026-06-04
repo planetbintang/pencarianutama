@@ -3,540 +3,625 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pencarian Utama - Digital Media Indonesia</title>
-    <meta name="description" content="Sistem Pencarian Utama dengan AI, Cloud, dan Manajemen Lengkap">
-    <link rel="stylesheet" href="main.css">
-    <link rel="stylesheet" href="dashboard.css">
-    <link rel="stylesheet" href="search.css">
-    <link rel="stylesheet" href="ai-studio.css">
-    <link rel="stylesheet" href="cloud-panel.css">
-    <link rel="stylesheet" href="traffic-monitor.css">
-    <link rel="stylesheet" href="domain-manager.css">
-    <link rel="stylesheet" href="vm-control.css">
-    <link rel="stylesheet" href="whm-panel.css">
-    <link rel="stylesheet" href="bootstrap-custom.css">
-    <link rel="stylesheet" href="wordpress-theme.css">
-    <link rel="stylesheet" href="joomla-template.css">
-    <link rel="icon" type="image/png" href="favicon.png">
+    <meta name="description" content="Digital Media Indonesia - Pencarian Utama Portal Mewah & Elegan">
+    <meta name="keywords" content="digital, media, indonesia, pencarian, portal, mewah, elegan">
+    <meta name="author" content="Digital Media Indonesia">
+    <title>Digital Media Indonesia | Pencarian Utama</title>
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="assets/css/main.css" as="style">
+    <link rel="preload" href="assets/js/core.js" as="script">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/typography.css">
+    <link rel="stylesheet" href="assets/css/utilities.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+    <link rel="stylesheet" href="assets/css/navigation.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Digital Media Indonesia | Pencarian Utama">
+    <meta property="og:description" content="Portal Digital Mewah & Elegan untuk Indonesia">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    <meta property="og:url" content="https://digitalmediaindonesia.github.io/pencarianutama/">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Digital Media Indonesia | Pencarian Utama">
+    <meta name="twitter:description" content="Portal Digital Mewah & Elegan untuk Indonesia">
+    <meta name="twitter:image" content="assets/images/twitter-card.jpg">
 </head>
-<body class="theme-light">
-    <!-- Header Navigation -->
-    <header class="main-header" id="mainHeader">
+<body class="home-page loaded">
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loader-container">
+            <div class="logo-loader">
+                <svg class="logo-spinner" viewBox="0 0 100 100" width="80" height="80">
+                    <circle class="spinner-circle" cx="50" cy="50" r="45" fill="none" stroke-width="6"/>
+                    <path class="spinner-path" d="M50 10 A40 40 0 0 1 90 50" fill="none" stroke-width="6"/>
+                </svg>
+            </div>
+            <div class="loading-text">Memuat Pengalaman Mewah...</div>
+            <div class="loading-progress">
+                <div class="progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="main-header" id="main-header">
         <div class="header-top">
-            <div class="logo-section">
-                <img src="logo.png" alt="Digital Media Indonesia" class="main-logo">
-                <h1 class="site-title">Pencarian Utama</h1>
-                <span class="prod-domain">prod.enterpro.app</span>
-            </div>
-            <div class="search-global">
-                <form class="global-search-form" id="globalSearchForm">
-                    <input type="text" class="search-input" placeholder="Cari di seluruh sistem..." id="globalSearchInput">
-                    <button type="submit" class="search-btn"><img src="search-icon.png" alt="Cari"></button>
-                </form>
-            </div>
-            <div class="header-actions">
-                <button class="theme-toggle" id="themeToggle">🌓</button>
-                <button class="ai-assistant-btn" id="aiAssistantBtn">🤖 AI</button>
-                <div class="user-menu">
-                    <img src="avatar-default.png" alt="User" class="user-avatar">
-                    <span class="username">Admin</span>
+            <div class="container">
+                <div class="header-top-content">
+                    <div class="contact-info">
+                        <span class="info-item">
+                            <svg class="icon" width="16" height="16" viewBox="0 0 24 24">
+                                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                            info@digitalmediaindonesia.com
+                        </span>
+                        <span class="info-item">
+                            <svg class="icon" width="16" height="16" viewBox="0 0 24 24">
+                                <path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                            </svg>
+                            +62 21 5555 8888
+                        </span>
+                    </div>
+                    <div class="top-actions">
+                        <a href="login.html" class="btn-link">Masuk</a>
+                        <a href="register.html" class="btn-primary btn-sm">Daftar</a>
+                        <div class="language-switcher">
+                            <button class="lang-btn" data-dropdown="lang">
+                                <img src="assets/images/flag-id.svg" alt="Indonesia" width="20">
+                                <span>ID</span>
+                                <svg class="arrow" width="12" height="12" viewBox="0 0 24 24">
+                                    <path d="M7 10l5 5 5-5z"/>
+                                </svg>
+                            </button>
+                            <div class="dropdown-menu" id="lang-dropdown">
+                                <a href="#" class="dropdown-item active">Bahasa Indonesia</a>
+                                <a href="#" class="dropdown-item">English</a>
+                                <a href="#" class="dropdown-item">中文</a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
         
-        <!-- Main Navigation Menu -->
-        <nav class="main-nav" id="mainNav">
-            <ul class="nav-menu">
-                <li class="nav-item dropdown">
-                    <a href="#" class="nav-link" data-menu="beranda">Beranda</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#dashboard" data-tab="dashboard-overview">Dashboard</a></li>
-                        <li><a href="#analytics" data-tab="analytics-realtime">Analitik Real-time</a></li>
-                        <li><a href="#quick-access" data-tab="quick-access">Akses Cepat</a></li>
-                        <li><a href="#notifications" data-tab="notifications">Notifikasi</a></li>
-                        <li><a href="#bookmarks" data-tab="bookmarks">Bookmark</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a href="#" class="nav-link" data-menu="pencarian">Pencarian</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#web-search" data-tab="web-search">Pencarian Web</a></li>
-                        <li><a href="#image-search" data-tab="image-search">Pencarian Gambar</a></li>
-                        <li><a href="#video-search" data-tab="video-search">Pencarian Video</a></li>
-                        <li><a href="#news-search" data-tab="news-search">Pencarian Berita</a></li>
-                        <li><a href="#academic-search" data-tab="academic-search">Pencarian Akademik</a></li>
-                        <li><a href="#code-search" data-tab="code-search">Pencarian Kode</a></li>
-                        <li><a href="#file-search" data-tab="file-search">Pencarian File</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a href="#" class="nav-link" data-menu="ai-studio">AI Studio</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#ai-chat" data-tab="ai-chat">Chat AI</a></li>
-                        <li><a href="#ai-generate" data-tab="ai-generate">Generate Konten</a></li>
-                        <li><a href="#ai-code" data-tab="ai-code">AI Coding</a></li>
-                        <li><a href="#ai-image" data-tab="ai-image">AI Gambar</a></li>
-                        <li><a href="#ai-voice" data-tab="ai-voice">AI Suara</a></li>
-                        <li><a href="#ai-translate" data-tab="ai-translate">Terjemahan</a></li>
-                        <li><a href="#ai-analyze" data-tab="ai-analyze">Analisis Data</a></li>
-                        <li><a href="#ai-train" data-tab="ai-train">Training Model</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a href="#" class="nav-link" data-menu="cloud">Cloud System</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#cloud-dashboard" data-tab="cloud-dashboard">Dashboard Cloud</a></li>
-                        <li><a href="#cloud-storage" data-tab="cloud-storage">Penyimpanan</a></li>
-                        <li><a href="#cloud-compute" data-tab="cloud-compute">Compute</a></li>
-                        <li><a href="#cloud-network" data-tab="cloud-network">Jaringan</a></li>
-                        <li><a href="#cloud-database" data-tab="cloud-database">Database</a></li>
-                        <li><a href="#cloud-security" data-tab="cloud-security">Keamanan</a></li>
-                        <li><a href="#cloud-backup" data-tab="cloud-backup">Backup</a></li>
-                        <li><a href="#cloud-cdn" data-tab="cloud-cdn">CDN</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a href="#" class="nav-link" data-menu="domain">Domain Manager</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#domain-list" data-tab="domain-list">Daftar Domain</a></li>
-                        <li><a href="#domain-register" data-tab="domain-register">Registrasi</a></li>
-                        <li><a href="#domain-transfer" data-tab="domain-transfer">Transfer</a></li>
-                        <li><a href="#domain-dns" data-tab="domain-dns">DNS Management</a></li>
-                        <li><a href="#domain-ssl" data-tab="domain-ssl">SSL Certificates</a></li>
-                        <li><a href="#domain-whois" data-tab="domain-whois">WHOIS Lookup</a></li>
-                        <li><a href="#domain-bulk" data-tab="domain-bulk">Bulk Operations</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a href="#" class="nav-link" data-menu="vm">Virtual Machines</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#vm-list" data-tab="vm-list">Daftar VM</a></li>
-                        <li><a href="#vm-create" data-tab="vm-create">Buat VM Baru</a></li>
-                        <li><a href="#vm-manage" data-tab="vm-manage">Kelola VM</a></li>
-                        <li><a href="#vm-snapshots" data-tab="vm-snapshots">Snapshots</a></li>
-                        <li><a href="#vm-templates" data-tab="vm-templates">Templates</a></li>
-                        <li><a href="#vm-monitoring" data-tab="vm-monitoring">Monitoring</a></li>
-                        <li><a href="#vm-console" data-tab="vm-console">Console Access</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a href="#" class="nav-link" data-menu="whm">WHM Panel</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#whm-home" data-tab="whm-home">Home</a></li>
-                        <li><a href="#whm-packages" data-tab="whm-packages">Packages</a></li>
-                        <li><a href="#whm-accounts" data-tab="whm-accounts">Accounts</a></li>
-                        <li><a href="#whm-server" data-tab="whm-server">Server Status</a></li>
-                        <li><a href="#whm-security" data-tab="whm-security">Security Center</a></li>
-                        <li><a href="#whm-scripts" data-tab="whm-scripts">Scripts</a></li>
-                        <li><a href="#whm-backup" data-tab="whm-backup">Backup Configuration</a></li>
-                        <li><a href="#whm-logs" data-tab="whm-logs">System Logs</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a href="#" class="nav-link" data-menu="traffic">Traffic System</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#traffic-overview" data-tab="traffic-overview">Overview</a></li>
-                        <li><a href="#traffic-realtime" data-tab="traffic-realtime">Real-time</a></li>
-                        <li><a href="#traffic-sources" data-tab="traffic-sources">Sumber Traffic</a></li>
-                        <li><a href="#traffic-geography" data-tab="traffic-geography">Geografi</a></li>
-                        <li><a href="#traffic-devices" data-tab="traffic-devices">Perangkat</a></li>
-                        <li><a href="#traffic-conversion" data-tab="traffic-conversion">Konversi</a></li>
-                        <li><a href="#traffic-ads" data-tab="traffic-ads">Google Ads</a></li>
-                        <li><a href="#traffic-youtube" data-tab="traffic-youtube">YouTube Analytics</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a href="#" class="nav-link" data-menu="design">Design System</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#design-bootstrap" data-tab="design-bootstrap">Bootstrap Components</a></li>
-                        <li><a href="#design-wordpress" data-tab="design-wordpress">WordPress Theme</a></li>
-                        <li><a href="#design-joomla" data-tab="design-joomla">Joomla Template</a></li>
-                        <li><a href="#design-custom" data-tab="design-custom">Custom Design</a></li>
-                        <li><a href="#design-builder" data-tab="design-builder">Page Builder</a></li>
-                        <li><a href="#design-themes" data-tab="design-themes">Theme Manager</a></li>
-                        <li><a href="#design-plugins" data-tab="design-plugins">Plugin System</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a href="#" class="nav-link" data-menu="content">Content Manager</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#content-posts" data-tab="content-posts">Posts</a></li>
-                        <li><a href="#content-pages" data-tab="content-pages">Pages</a></li>
-                        <li><a href="#content-media" data-tab="content-media">Media Library</a></li>
-                        <li><a href="#content-categories" data-tab="content-categories">Kategori</a></li>
-                        <li><a href="#content-tags" data-tab="content-tags">Tags</a></li>
-                        <li><a href="#content-comments" data-tab="content-comments">Comments</a></li>
-                        <li><a href="#content-schedule" data-tab="content-schedule">Schedule</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a href="#" class="nav-link" data-menu="tools">Developer Tools</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#dev-editor" data-tab="dev-editor">Code Editor</a></li>
-                        <li><a href="#dev-terminal" data-tab="dev-terminal">Terminal</a></li>
-                        <li><a href="#dev-api" data-tab="dev-api">API Manager</a></li>
-                        <li><a href="#dev-database" data-tab="dev-database">Database Manager</a></li>
-                        <li><a href="#dev-git" data-tab="dev-git">Git Repository</a></li>
-                        <li><a href="#dev-deploy" data-tab="dev-deploy">Deployment</a></li>
-                        <li><a href="#dev-debug" data-tab="dev-debug">Debug Console</a></li>
-                        <li><a href="#dev-performance" data-tab="dev-performance">Performance</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a href="#" class="nav-link" data-menu="security">Security</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#sec-firewall" data-tab="sec-firewall">Firewall</a></li>
-                        <li><a href="#sec-ddos" data-tab="sec-ddos">DDoS Protection</a></li>
-                        <li><a href="#sec-waf" data-tab="sec-waf">Web Application Firewall</a></li>
-                        <li><a href="#sec-malware" data-tab="sec-malware">Malware Scan</a></li>
-                        <li><a href="#sec-audit" data-tab="sec-audit">Security Audit</a></li>
-                        <li><a href="#sec-2fa" data-tab="sec-2fa">Two-Factor Auth</a></li>
-                        <li><a href="#sec-logs" data-tab="sec-logs">Security Logs</a></li>
-                    </ul>
-                </li>
-                <li class="nav-item dropdown">
-                    <a href="#" class="nav-link" data-menu="settings">Pengaturan</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="#settings-general" data-tab="settings-general">Umum</a></li>
-                        <li><a href="#settings-account" data-tab="settings-account">Akun</a></li>
-                        <li><a href="#settings-language" data-tab="settings-language">Bahasa</a></li>
-                        <li><a href="#settings-notifications" data-tab="settings-notifications">Notifikasi</a></li>
-                        <li><a href="#settings-privacy" data-tab="settings-privacy">Privasi</a></li>
-                        <li><a href="#settings-integrations" data-tab="settings-integrations">Integrasi</a></li>
-                        <li><a href="#settings-api" data-tab="settings-api">API Keys</a></li>
-                        <li><a href="#settings-billing" data-tab="settings-billing">Billing</a></li>
-                    </ul>
-                </li>
-            </ul>
-        </nav>
+        <div class="header-main">
+            <div class="container">
+                <div class="header-main-content">
+                    <div class="logo">
+                        <a href="index.html" class="logo-link">
+                            <img src="assets/images/logo.svg" alt="Digital Media Indonesia" class="logo-img">
+                            <div class="logo-text">
+                                <span class="logo-title">Digital Media</span>
+                                <span class="logo-subtitle">Indonesia</span>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <nav class="main-navigation" id="main-nav">
+                        <ul class="nav-menu">
+                            <li class="nav-item has-dropdown">
+                                <a href="beranda.html" class="nav-link active">
+                                    <span>Beranda</span>
+                                    <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24">
+                                        <path d="M7 10l5 5 5-5z"/>
+                                    </svg>
+                                </a>
+                                <div class="dropdown-mega">
+                                    <div class="mega-container">
+                                        <div class="mega-column">
+                                            <h4 class="mega-title">Utama</h4>
+                                            <ul class="mega-links">
+                                                <li><a href="beranda.html">Beranda</a></li>
+                                                <li><a href="tentang.html">Tentang Kami</a></li>
+                                                <li><a href="visi-misi.html">Visi & Misi</a></li>
+                                                <li><a href="tim.html">Tim Kami</a></li>
+                                                <li><a href="karir.html">Karir</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="mega-column">
+                                            <h4 class="mega-title">Layanan</h4>
+                                            <ul class="mega-links">
+                                                <li><a href="layanan-digital.html">Solusi Digital</a></li>
+                                                <li><a href="cloud-computing.html">Cloud Computing</a></li>
+                                                <li><a href="ai-solutions.html">AI Solutions</a></li>
+                                                <li><a href="analytics.html">Analytics</a></li>
+                                                <li><a href="security.html">Keamanan</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="mega-column">
+                                            <h4 class="mega-title">Produk</h4>
+                                            <ul class="mega-links">
+                                                <li><a href="produk-enterprise.html">Enterprise</a></li>
+                                                <li><a href="produk-business.html">Business</a></li>
+                                                <li><a href="produk-startup.html">Startup</a></li>
+                                                <li><a href="produk-personal.html">Personal</a></li>
+                                                <li><a href="produk-custom.html">Custom</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="mega-column mega-featured">
+                                            <div class="featured-box">
+                                                <h4>Platform Terbaru</h4>
+                                                <p>Temukan solusi digital terkini untuk bisnis Anda</p>
+                                                <a href="platform.html" class="btn-primary">Jelajahi</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            
+                            <li class="nav-item has-dropdown">
+                                <a href="solusi.html" class="nav-link">
+                                    <span>Solusi</span>
+                                    <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24">
+                                        <path d="M7 10l5 5 5-5z"/>
+                                    </svg>
+                                </a>
+                                <div class="dropdown-menu">
+                                    <a href="solusi-enterprise.html" class="dropdown-item">Enterprise Solution</a>
+                                    <a href="solusi-sme.html" class="dropdown-item">UKM Solution</a>
+                                    <a href="solusi-startup.html" class="dropdown-item">Startup Package</a>
+                                    <a href="solusi-government.html" class="dropdown-item">Government</a>
+                                    <a href="solusi-education.html" class="dropdown-item">Education</a>
+                                    <a href="solusi-healthcare.html" class="dropdown-item">Healthcare</a>
+                                    <a href="solusi-retail.html" class="dropdown-item">Retail</a>
+                                    <a href="solusi-finance.html" class="dropdown-item">Finance</a>
+                                </div>
+                            </li>
+                            
+                            <li class="nav-item has-dropdown">
+                                <a href="produk.html" class="nav-link">
+                                    <span>Produk</span>
+                                    <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24">
+                                        <path d="M7 10l5 5 5-5z"/>
+                                    </svg>
+                                </a>
+                                <div class="dropdown-menu">
+                                    <a href="cloud-platform.html" class="dropdown-item">Cloud Platform</a>
+                                    <a href="ai-studio.html" class="dropdown-item">AI Studio</a>
+                                    <a href="analytics-pro.html" class="dropdown-item">Analytics Pro</a>
+                                    <a href="security-suite.html" class="dropdown-item">Security Suite</a>
+                                    <a href="dev-tools.html" class="dropdown-item">Developer Tools</a>
+                                    <a href="api-management.html" class="dropdown-item">API Management</a>
+                                    <a href="data-warehouse.html" class="dropdown-item">Data Warehouse</a>
+                                    <a href="iot-platform.html" class="dropdown-item">IoT Platform</a>
+                                </div>
+                            </li>
+                            
+                            <li class="nav-item has-dropdown">
+                                <a href="resources.html" class="nav-link">
+                                    <span>Sumber Daya</span>
+                                    <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24">
+                                        <path d="M7 10l5 5 5-5z"/>
+                                    </svg>
+                                </a>
+                                <div class="dropdown-menu">
+                                    <a href="documentation.html" class="dropdown-item">Dokumentasi</a>
+                                    <a href="tutorials.html" class="dropdown-item">Tutorial</a>
+                                    <a href="webinars.html" class="dropdown-item">Webinar</a>
+                                    <a href="whitepapers.html" class="dropdown-item">Whitepapers</a>
+                                    <a href="case-studies.html" class="dropdown-item">Case Studies</a>
+                                    <a href="blog.html" class="dropdown-item">Blog</a>
+                                    <a href="faq.html" class="dropdown-item">FAQ</a>
+                                    <a href="support.html" class="dropdown-item">Support</a>
+                                </div>
+                            </li>
+                            
+                            <li class="nav-item has-dropdown">
+                                <a href="pricing.html" class="nav-link">
+                                    <span>Harga</span>
+                                    <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24">
+                                        <path d="M7 10l5 5 5-5z"/>
+                                    </svg>
+                                </a>
+                                <div class="dropdown-menu">
+                                    <a href="pricing-personal.html" class="dropdown-item">Personal</a>
+                                    <a href="pricing-business.html" class="dropdown-item">Business</a>
+                                    <a href="pricing-enterprise.html" class="dropdown-item">Enterprise</a>
+                                    <a href="pricing-custom.html" class="dropdown-item">Custom</a>
+                                    <a href="calculator.html" class="dropdown-item">Kalkulator</a>
+                                    <a href="comparison.html" class="dropdown-item">Perbandingan</a>
+                                </div>
+                            </li>
+                            
+                            <li class="nav-item has-dropdown">
+                                <a href="partners.html" class="nav-link">
+                                    <span>Mitra</span>
+                                    <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24">
+                                        <path d="M7 10l5 5 5-5z"/>
+                                    </svg>
+                                </a>
+                                <div class="dropdown-menu">
+                                    <a href="partner-program.html" class="dropdown-item">Program Mitra</a>
+                                    <a href="resellers.html" class="dropdown-item">Reseller</a>
+                                    <a href="technology-partners.html" class="dropdown-item">Technology Partners</a>
+                                    <a href="consulting-partners.html" class="dropdown-item">Consulting Partners</a>
+                                    <a href="success-stories.html" class="dropdown-item">Success Stories</a>
+                                </div>
+                            </li>
+                            
+                            <li class="nav-item has-dropdown">
+                                <a href="company.html" class="nav-link">
+                                    <span>Perusahaan</span>
+                                    <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24">
+                                        <path d="M7 10l5 5 5-5z"/>
+                                    </svg>
+                                </a>
+                                <div class="dropdown-menu">
+                                    <a href="about.html" class="dropdown-item">Tentang Kami</a>
+                                    <a href="leadership.html" class="dropdown-item">Kepemimpinan</a>
+                                    <a href="investors.html" class="dropdown-item">Investor</a>
+                                    <a href="press.html" class="dropdown-item">Press Room</a>
+                                    <a href="awards.html" class="dropdown-item">Penghargaan</a>
+                                    <a href="sustainability.html" class="dropdown-item">Keberlanjutan</a>
+                                    <a href="contact.html" class="dropdown-item">Kontak</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </nav>
+                    
+                    <div class="header-actions">
+                        <div class="search-box">
+                            <button class="search-toggle" aria-label="Search">
+                                <svg width="20" height="20" viewBox="0 0 24 24">
+                                    <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                                </svg>
+                            </button>
+                            <div class="search-panel">
+                                <input type="text" class="search-input" placeholder="Cari...">
+                                <button class="search-submit">
+                                    <svg width="20" height="20" viewBox="0 0 24 24">
+                                        <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <button class="mobile-menu-toggle" aria-label="Menu">
+                            <span class="hamburger"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
     </header>
 
-    <!-- Main Content Area -->
-    <main class="main-content" id="mainContent">
-        <!-- Dashboard Tab -->
-        <section class="tab-content active" id="dashboard-overview" data-tab="dashboard-overview">
-            <div class="dashboard-container">
-                <div class="stats-grid">
-                    <div class="stat-card">
-                        <div class="stat-icon">🔍</div>
-                        <div class="stat-info">
-                            <h3>Total Pencarian</h3>
-                            <p class="stat-value" id="totalSearches">0</p>
-                            <span class="stat-change positive">+12.5%</span>
-                        </div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-icon">👥</div>
-                        <div class="stat-info">
-                            <h3>Pengunjung</h3>
-                            <p class="stat-value" id="totalVisitors">0</p>
-                            <span class="stat-change positive">+8.3%</span>
-                        </div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-icon">💾</div>
-                        <div class="stat-info">
-                            <h3>Data Tersimpan</h3>
-                            <p class="stat-value" id="dataStored">0 TB</p>
-                            <span class="stat-change neutral">0%</span>
-                        </div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-icon">⚡</div>
-                        <div class="stat-info">
-                            <h3>Uptime</h3>
-                            <p class="stat-value" id="uptime">99.99%</p>
-                            <span class="stat-change positive">Stabil</span>
-                        </div>
-                    </div>
-                </div>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <img src="assets/images/logo.svg" alt="Logo" class="mobile-logo">
+            <button class="mobile-menu-close" aria-label="Close Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24">
+                    <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+                </svg>
+            </button>
+        </div>
+        <div class="mobile-menu-content">
+            <!-- Mobile menu items will be populated by JS -->
+        </div>
+    </div>
 
-                <div class="dashboard-widgets">
-                    <div class="widget search-widget">
-                        <h4>Pencarian Terpopuler</h4>
-                        <div id="popularSearches"></div>
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-background">
+                <div class="hero-gradient"></div>
+                <div class="hero-particles" id="particles"></div>
+                <video class="hero-video" autoplay muted loop playsinline>
+                    <source src="assets/videos/hero-bg.mp4" type="video/mp4">
+                </video>
+            </div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge animate-fade-in">
+                        <span class="badge-icon">✨</span>
+                        <span>Platform Digital Terdepan di Indonesia</span>
                     </div>
-                    <div class="widget traffic-widget">
-                        <h4>Traffic Real-time</h4>
-                        <canvas id="trafficChart"></canvas>
+                    
+                    <h1 class="hero-title animate-slide-up">
+                        <span class="title-line">Transformasi Digital</span>
+                        <span class="title-line highlight">Tanpa Batas</span>
+                    </h1>
+                    
+                    <p class="hero-description animate-slide-up delay-1">
+                        Solusi cloud computing, artificial intelligence, dan analitik data terintegrasi 
+                        untuk mempercepat pertumbuhan bisnis Anda di era digital.
+                    </p>
+                    
+                    <div class="hero-actions animate-slide-up delay-2">
+                        <a href="mulai.html" class="btn-primary btn-lg">
+                            <span>Mulai Sekarang</span>
+                            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24">
+                                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                            </svg>
+                        </a>
+                        <a href="demo.html" class="btn-secondary btn-lg">
+                            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <span>Lihat Demo</span>
+                        </a>
                     </div>
-                    <div class="widget ai-widget">
-                        <h4>AI Activity</h4>
-                        <div id="aiActivity"></div>
-                    </div>
-                    <div class="widget system-widget">
-                        <h4>Status Sistem</h4>
-                        <div id="systemStatus"></div>
+                    
+                    <div class="hero-stats animate-fade-in delay-3">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="10000">0</div>
+                            <div class="stat-label">Pelanggan Aktif</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="99">0</div>
+                            <div class="stat-suffix">.9%</div>
+                            <div class="stat-label">Uptime SLA</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="50">0</div>
+                            <div class="stat-suffix">+</div>
+                            <div class="stat-label">Negara</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="24">0</div>
+                            <div class="stat-suffix">/7</div>
+                            <div class="stat-label">Support</div>
+                        </div>
                     </div>
                 </div>
             </div>
+            
+            <div class="hero-scroll-indicator">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <span>Gulir ke bawah</span>
+            </div>
         </section>
 
-        <!-- AI Chat Tab -->
-        <section class="tab-content" id="ai-chat" data-tab="ai-chat">
-            <div class="ai-studio-container">
-                <div class="ai-sidebar">
-                    <button class="new-chat-btn" id="newChatBtn">+ Chat Baru</button>
-                    <div class="chat-history" id="chatHistory"></div>
+        <!-- Features Section -->
+        <section class="features-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Fitur Unggulan</div>
+                    <h2 class="section-title">Teknologi Canggih untuk Bisnis Modern</h2>
+                    <p class="section-description">
+                        Platform kami dilengkapi dengan fitur-fitur terkini yang dirancang 
+                        untuk meningkatkan efisiensi dan produktivitas bisnis Anda.
+                    </p>
                 </div>
-                <div class="ai-main">
-                    <div class="chat-messages" id="chatMessages">
-                        <div class="message ai-message">
-                            <div class="message-avatar">🤖</div>
-                            <div class="message-content">
-                                <p>Halo! Saya AI Assistant Anda. Ada yang bisa saya bantu?</p>
+                
+                <div class="features-grid">
+                    <div class="feature-card" data-aos="fade-up">
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24">
+                                    <path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/>
+                                </svg>
                             </div>
                         </div>
+                        <h3 class="feature-title">Cloud Infrastructure</h3>
+                        <p class="feature-description">
+                            Infrastruktur cloud yang scalable dan reliable dengan jaminan uptime 99.9%
+                        </p>
+                        <ul class="feature-list">
+                            <li>Auto Scaling</li>
+                            <li>Load Balancing</li>
+                            <li>Multi-Region</li>
+                        </ul>
+                        <a href="cloud.html" class="feature-link">
+                            Pelajari Lebih Lanjut
+                            <svg width="16" height="16" viewBox="0 0 24 24">
+                                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                            </svg>
+                        </a>
                     </div>
-                    <div class="chat-input-area">
-                        <textarea id="chatInput" placeholder="Ketik pesan Anda..."></textarea>
-                        <div class="input-actions">
-                            <button class="attach-btn">📎</button>
-                            <button class="voice-btn">🎤</button>
-                            <button class="send-btn" id="sendMessageBtn">Kirim</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Search Tab -->
-        <section class="tab-content" id="web-search" data-tab="web-search">
-            <div class="search-page-container">
-                <div class="search-hero">
-                    <img src="search-logo.png" alt="Pencarian" class="search-hero-logo">
-                    <h1>Cari apa saja di internet</h1>
-                    <form class="search-form-large" id="searchFormLarge">
-                        <input type="text" class="search-input-large" placeholder="Masukkan kata kunci..." id="searchInputLarge">
-                        <button type="submit" class="search-button-large">🔍 Cari</button>
-                    </form>
-                    <div class="search-tabs">
-                        <button class="search-tab active" data-search-type="web">Web</button>
-                        <button class="search-tab" data-search-type="images">Gambar</button>
-                        <button class="search-tab" data-search-type="videos">Video</button>
-                        <button class="search-tab" data-search-type="news">Berita</button>
-                        <button class="search-tab" data-search-type="academic">Akademik</button>
-                    </div>
-                </div>
-                <div class="search-results" id="searchResults"></div>
-            </div>
-        </section>
-
-        <!-- Cloud Dashboard Tab -->
-        <section class="tab-content" id="cloud-dashboard" data-tab="cloud-dashboard">
-            <div class="cloud-panel">
-                <div class="cloud-header">
-                    <h2>IBM Cloud Style Dashboard</h2>
-                    <div class="cloud-status">
-                        <span class="status-indicator online">● Online</span>
-                    </div>
-                </div>
-                <div class="cloud-resources">
-                    <div class="resource-card">
-                        <h4>Compute Instances</h4>
-                        <p class="resource-count">12</p>
-                        <div class="resource-usage">
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 65%"></div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24">
+                                    <path d="M21 10.12h-6.78l2.74-2.82c-2.73-2.7-7.15-2.8-9.88-.1-2.73 2.71-2.73 7.08 0 9.79 2.73 2.71 7.15 2.71 9.88 0C18.32 15.65 19 14.08 19 12.1h2c0 1.98-.88 4.55-2.64 6.29-3.51 3.48-9.21 3.48-12.72 0-3.5-3.47-3.53-9.11-.02-12.58s9.14-3.47 12.65 0L21 3v7.12zM12.5 8v4.25l3.5 2.08-.72 1.21L11 13V8h1.5z"/>
+                                </svg>
                             </div>
-                            <span>65% Used</span>
                         </div>
+                        <h3 class="feature-title">AI & Machine Learning</h3>
+                        <p class="feature-description">
+                            Kecerdasan buatan untuk otomatisasi dan insights bisnis yang lebih dalam
+                        </p>
+                        <ul class="feature-list">
+                            <li>Predictive Analytics</li>
+                            <li>Natural Language Processing</li>
+                            <li>Computer Vision</li>
+                        </ul>
+                        <a href="ai.html" class="feature-link">
+                            Pelajari Lebih Lanjut
+                            <svg width="16" height="16" viewBox="0 0 24 24">
+                                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                            </svg>
+                        </a>
                     </div>
-                    <div class="resource-card">
-                        <h4>Storage</h4>
-                        <p class="resource-count">2.4 TB</p>
-                        <div class="resource-usage">
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 48%"></div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24">
+                                    <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/>
+                                </svg>
                             </div>
-                            <span>48% Used</span>
                         </div>
+                        <h3 class="feature-title">Advanced Analytics</h3>
+                        <p class="feature-description">
+                            Dashboard analitik real-time untuk monitoring performa bisnis
+                        </p>
+                        <ul class="feature-list">
+                            <li>Real-time Dashboards</li>
+                            <li>Custom Reports</li>
+                            <li>Data Visualization</li>
+                        </ul>
+                        <a href="analytics.html" class="feature-link">
+                            Pelajari Lebih Lanjut
+                            <svg width="16" height="16" viewBox="0 0 24 24">
+                                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                            </svg>
+                        </a>
                     </div>
-                    <div class="resource-card">
-                        <h4>Bandwidth</h4>
-                        <p class="resource-count">850 GB</p>
-                        <div class="resource-usage">
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 72%"></div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon">
+                                <svg width="40" height="40" viewBox="0 0 24 24">
+                                    <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
+                                </svg>
                             </div>
-                            <span>72% Used</span>
                         </div>
+                        <h3 class="feature-title">Enterprise Security</h3>
+                        <p class="feature-description">
+                            Keamanan tingkat enterprise dengan enkripsi end-to-end
+                        </p>
+                        <ul class="feature-list">
+                            <li>DDoS Protection</li>
+                            <li>SSL/TLS Encryption</li>
+                            <li>Compliance Certified</li>
+                        </ul>
+                        <a href="security.html" class="feature-link">
+                            Pelajari Lebih Lanjut
+                            <svg width="16" height="16" viewBox="0 0 24 24">
+                                <path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                            </svg>
+                        </a>
                     </div>
-                    <div class="resource-card">
-                        <h4>Databases</h4>
-                        <p class="resource-count">8</p>
-                        <div class="resource-usage">
-                            <div class="progress-bar">
-                                <div class="progress" style="width: 35%"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products-section section-padding bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Produk Kami</div>
+                    <h2 class="section-title">Solusi Lengkap untuk Setiap Kebutuhan</h2>
+                    <p class="section-description">
+                        Pilih paket yang sesuai dengan skala dan kebutuhan bisnis Anda
+                    </p>
+                </div>
+                
+                <div class="products-tabs">
+                    <div class="tabs-navigation">
+                        <button class="tab-btn active" data-tab="all">Semua</button>
+                        <button class="tab-btn" data-tab="cloud">Cloud</button>
+                        <button class="tab-btn" data-tab="ai">AI</button>
+                        <button class="tab-btn" data-tab="analytics">Analytics</button>
+                        <button class="tab-btn" data-tab="security">Security</button>
+                    </div>
+                    
+                    <div class="products-grid">
+                        <div class="product-card" data-category="cloud">
+                            <div class="product-badge">Popular</div>
+                            <div class="product-image">
+                                <img src="assets/images/product-cloud.svg" alt="Cloud Platform">
                             </div>
-                            <span>35% Used</span>
+                            <div class="product-content">
+                                <h3 class="product-title">Cloud Platform Pro</h3>
+                                <p class="product-description">
+                                    Platform cloud lengkap dengan auto-scaling dan high availability
+                                </p>
+                                <div class="product-features">
+                                    <span class="feature-tag">99.9% Uptime</span>
+                                    <span class="feature-tag">Auto Scale</span>
+                                    <span class="feature-tag">Global CDN</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="price-currency">Rp</span>
+                                    <span class="price-amount">499.000</span>
+                                    <span class="price-period">/bulan</span>
+                                </div>
+                                <a href="produk-cloud.html" class="btn-primary btn-block">Detail Produk</a>
+                            </div>
                         </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Domain Manager Tab -->
-        <section class="tab-content" id="domain-list" data-tab="domain-list">
-            <div class="domain-manager">
-                <div class="domain-header">
-                    <h2>Namecheap Style Domain Manager</h2>
-                    <button class="btn-primary" id="registerDomainBtn">Registrasi Domain</button>
-                </div>
-                <div class="domain-table">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Domain</th>
-                                <th>Status</th>
-                                <th>Expiry</th>
-                                <th>Auto Renew</th>
-                                <th>DNS</th>
-                                <th>Actions</th>
-                            </tr>
-                        </thead>
-                        <tbody id="domainTableBody">
-                            <tr>
-                                <td>digitalmediaindonesia.com</td>
-                                <td><span class="status-badge active">Active</span></td>
-                                <td>2025-12-15</td>
-                                <td>✓</td>
-                                <td><button class="btn-sm">Manage</button></td>
-                                <td>
-                                    <button class="btn-sm">Edit</button>
-                                    <button class="btn-sm">Delete</button>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </section>
-
-        <!-- WHM Panel Tab -->
-        <section class="tab-content" id="whm-home" data-tab="whm-home">
-            <div class="whm-panel">
-                <div class="whm-sidebar">
-                    <ul class="whm-menu">
-                        <li><a href="#whm-home" class="active">Home</a></li>
-                        <li><a href="#whm-packages">Packages</a></li>
-                        <li><a href="#whm-accounts">Accounts</a></li>
-                        <li><a href="#whm-server">Server</a></li>
-                        <li><a href="#whm-security">Security</a></li>
-                        <li><a href="#whm-scripts">Scripts</a></li>
-                        <li><a href="#whm-backup">Backup</a></li>
-                        <li><a href="#whm-logs">Logs</a></li>
-                    </ul>
-                </div>
-                <div class="whm-content">
-                    <h2>WHM Control Panel</h2>
-                    <div class="server-info">
-                        <div class="info-row">
-                            <span>Server Name:</span>
-                            <strong>prod.enterpro.app</strong>
+                        
+                        <div class="product-card" data-category="ai">
+                            <div class="product-badge new">Baru</div>
+                            <div class="product-image">
+                                <img src="assets/images/product-ai.svg" alt="AI Studio">
+                            </div>
+                            <div class="product-content">
+                                <h3 class="product-title">AI Studio Enterprise</h3>
+                                <p class="product-description">
+                                    Studio AI lengkap untuk pengembangan model machine learning
+                                </p>
+                                <div class="product-features">
+                                    <span class="feature-tag">Pre-trained Models</span>
+                                    <span class="feature-tag">Custom Training</span>
+                                    <span class="feature-tag">API Access</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="price-currency">Rp</span>
+                                    <span class="price-amount">999.000</span>
+                                    <span class="price-period">/bulan</span>
+                                </div>
+                                <a href="produk-ai.html" class="btn-primary btn-block">Detail Produk</a>
+                            </div>
                         </div>
-                        <div class="info-row">
-                            <span>IP Address:</span>
-                            <strong>192.168.1.100</strong>
+                        
+                        <div class="product-card" data-category="analytics">
+                            <div class="product-image">
+                                <img src="assets/images/product-analytics.svg" alt="Analytics Pro">
+                            </div>
+                            <div class="product-content">
+                                <h3 class="product-title">Analytics Pro</h3>
+                                <p class="product-description">
+                                    Platform analitik advanced dengan real-time dashboard
+                                </p>
+                                <div class="product-features">
+                                    <span class="feature-tag">Real-time Data</span>
+                                    <span class="feature-tag">Custom Reports</span>
+                                    <span class="feature-tag">ML Insights</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="price-currency">Rp</span>
+                                    <span class="price-amount">299.000</span>
+                                    <span class="price-period">/bulan</span>
+                                </div>
+                                <a href="produk-analytics.html" class="btn-primary btn-block">Detail Produk</a>
+                            </div>
                         </div>
-                        <div class="info-row">
-                            <span>OS:</span>
-                            <strong>CloudLinux 8</strong>
-                        </div>
-                        <div class="info-row">
-                            <span>cPanel Version:</span>
-                            <strong>120.0.15</strong>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Traffic Overview Tab -->
-        <section class="tab-content" id="traffic-overview" data-tab="traffic-overview">
-            <div class="traffic-dashboard">
-                <h2>Google Ads & YouTube Analytics Style</h2>
-                <div class="traffic-metrics">
-                    <div class="metric-card">
-                        <h4>Total Pageviews</h4>
-                        <p class="metric-value">1,234,567</p>
-                        <span class="metric-change">+15.2%</span>
-                    </div>
-                    <div class="metric-card">
-                        <h4>Unique Visitors</h4>
-                        <p class="metric-value">456,789</p>
-                        <span class="metric-change">+12.8%</span>
-                    </div>
-                    <div class="metric-card">
-                        <h4>Bounce Rate</h4>
-                        <p class="metric-value">32.5%</p>
-                        <span class="metric-change negative">-2.1%</span>
-                    </div>
-                    <div class="metric-card">
-                        <h4>Avg Session</h4>
-                        <p class="metric-value">4m 32s</p>
-                        <span class="metric-change">+8.5%</span>
-                    </div>
-                </div>
-                <div class="traffic-charts">
-                    <canvas id="trafficTrendChart"></canvas>
-                    <canvas id="trafficSourceChart"></canvas>
-                </div>
-            </div>
-        </section>
-
-        <!-- Virtual Machine Tab -->
-        <section class="tab-content" id="vm-list" data-tab="vm-list">
-            <div class="vm-manager">
-                <h2>CloudLinux Virtual Machine Manager</h2>
-                <button class="btn-primary" id="createVMBtn">Buat VM Baru</button>
-                <div class="vm-grid" id="vmGrid">
-                    <div class="vm-card">
-                        <div class="vm-status running"></div>
-                        <h4>VM-Production-01</h4>
-                        <p>Ubuntu 22.04 LTS</p>
-                        <p>4 vCPU | 8GB RAM | 100GB SSD</p>
-                        <div class="vm-actions">
-                            <button class="btn-sm">Start</button>
-                            <button class="btn-sm">Stop</button>
-                            <button class="btn-sm">Console</button>
-                            <button class="btn-sm">Settings</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Design System Tab -->
-        <section class="tab-content" id="design-bootstrap" data-tab="design-bootstrap">
-            <div class="design-system">
-                <h2>Bootstrap Component Library</h2>
-                <div class="component-showcase">
-                    <div class="component-section">
-                        <h3>Buttons</h3>
-                        <button class="btn btn-primary">Primary</button>
-                        <button class="btn btn-secondary">Secondary</button>
-                        <button class="btn btn-success">Success</button>
-                        <button class="btn btn-danger">Danger</button>
-                        <button class="btn btn-warning">Warning</button>
-                        <button class="btn btn-info">Info</button>
-                    </div>
-                    <div class="component-section">
-                        <h3>Forms</h3>
-                        <input type="text" class="form-control" placeholder="Text input">
-                        <select class="form-select">
-                            <option>Select option</option>
-                            <option>Option 1</option>
-                            <option>Option 2</option>
-                        </select>
-                    </div>
-                    <div class="component-section">
-                        <h3>Cards</h3>
-                        <div class="card">
-                            <div class="card-body">
-                                <h5 class="card-title">Card Title</h5>
-                                <p class="card-text">Some quick example text.</p>
-                                <button class="btn btn-primary">Go somewhere</button>
+                        
+                        <div class="product-card" data-category="security">
+                            <div class="product-image">
+                                <img src="assets/images/product-security.svg" alt="Security Suite">
+                            </div>
+                            <div class="product-content">
+                                <h3 class="product-title">Security Suite</h3>
+                                <p class="product-description">
+                                    Paket keamanan komprehensif untuk proteksi maksimal
+                                </p>
+                                <div class="product-features">
+                                    <span class="feature-tag">DDoS Protection</span>
+                                    <span class="feature-tag">WAF</span>
+                                    <span class="feature-tag">24/7 Monitoring</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="price-currency">Rp</span>
+                                    <span class="price-amount">599.000</span>
+                                    <span class="price-period">/bulan</span>
+                                </div>
+                                <a href="produk-security.html" class="btn-primary btn-block">Detail Produk</a>
                             </div>
                         </div>
                     </div>
@@ -544,344 +629,291 @@
             </div>
         </section>
 
-        <!-- Settings Tab -->
-        <section class="tab-content" id="settings-general" data-tab="settings-general">
-            <div class="settings-panel">
-                <h2>Pengaturan Umum</h2>
-                <form class="settings-form" id="settingsForm">
-                    <div class="form-group">
-                        <label for="siteName">Nama Situs</label>
-                        <input type="text" id="siteName" value="Pencarian Utama">
+        <!-- Testimonials Section -->
+        <section class="testimonials-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-badge">Testimoni</div>
+                    <h2 class="section-title">Apa Kata Mereka</h2>
+                    <p class="section-description">
+                        Dengar langsung dari pelanggan yang telah merasakan manfaat platform kami
+                    </p>
+                </div>
+                
+                <div class="testimonials-slider">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                        </div>
+                        <blockquote class="testimonial-text">
+                            "Platform ini telah mengubah cara kami beroperasi. Efisiensi meningkat 300% 
+                            dalam 3 bulan pertama penggunaan."
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <img src="assets/images/avatar-1.jpg" alt="Budi Santoso" class="author-avatar">
+                            <div class="author-info">
+                                <div class="author-name">Budi Santoso</div>
+                                <div class="author-title">CEO, Tech Startup Indonesia</div>
+                            </div>
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <label for="siteDescription">Deskripsi Situs</label>
-                        <textarea id="siteDescription">Sistem Pencarian Utama dengan AI dan Cloud</textarea>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                        </div>
+                        <blockquote class="testimonial-text">
+                            "Dukungan teknis yang luar biasa dan fitur AI yang sangat membantu 
+                            dalam pengambilan keputusan bisnis."
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <img src="assets/images/avatar-2.jpg" alt="Siti Rahma" class="author-avatar">
+                            <div class="author-info">
+                                <div class="author-name">Siti Rahma</div>
+                                <div class="author-title">CTO, E-commerce Nusantara</div>
+                            </div>
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <label for="language">Bahasa</label>
-                        <select id="language">
-                            <option value="id">Bahasa Indonesia</option>
-                            <option value="en">English</option>
-                            <option value="zh">中文</option>
-                            <option value="ar">العربية</option>
-                        </select>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                            <svg width="20" height="20" viewBox="0 0 24 24" class="star-filled">
+                                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+                            </svg>
+                        </div>
+                        <blockquote class="testimonial-text">
+                            "Infrastruktur cloud yang stabil dan aman. Sangat cocok untuk enterprise 
+                            dengan kebutuhan tinggi."
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <img src="assets/images/avatar-3.jpg" alt="Ahmad Wijaya" class="author-avatar">
+                            <div class="author-info">
+                                <div class="author-name">Ahmad Wijaya</div>
+                                <div class="author-title">IT Director, Bank Digital</div>
+                            </div>
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <label for="timezone">Zona Waktu</label>
-                        <select id="timezone">
-                            <option value="Asia/Jakarta">WIB (Jakarta)</option>
-                            <option value="Asia/Makassar">WITA (Makassar)</option>
-                            <option value="Asia/Jayapura">WIT (Jayapura)</option>
-                        </select>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section section-padding">
+            <div class="container">
+                <div class="cta-box">
+                    <div class="cta-content">
+                        <h2 class="cta-title">Siap Memulai Transformasi Digital?</h2>
+                        <p class="cta-description">
+                            Bergabunglah dengan ribuan bisnis yang telah sukses bertransformasi 
+                            bersama Digital Media Indonesia.
+                        </p>
+                        <div class="cta-actions">
+                            <a href="register.html" class="btn-primary btn-lg">Mulai Gratis</a>
+                            <a href="contact.html" class="btn-outline-white btn-lg">Hubungi Sales</a>
+                        </div>
                     </div>
-                    <div class="form-group">
-                        <label>
-                            <input type="checkbox" id="darkMode"> Mode Gelap
-                        </label>
+                    <div class="cta-image">
+                        <img src="assets/images/cta-illustration.svg" alt="Digital Transformation">
                     </div>
-                    <div class="form-group">
-                        <label>
-                            <input type="checkbox" id="notifications" checked> Aktifkan Notifikasi
-                        </label>
-                    </div>
-                    <button type="submit" class="btn-primary">Simpan Pengaturan</button>
-                </form>
+                </div>
             </div>
         </section>
     </main>
 
-    <!-- AI Assistant Floating Panel -->
-    <div class="ai-floating-panel" id="aiFloatingPanel">
-        <div class="ai-panel-header">
-            <h4>AI Assistant</h4>
-            <button class="close-panel" id="closeAiPanel">✕</button>
-        </div>
-        <div class="ai-panel-content" id="aiPanelContent"></div>
-        <div class="ai-panel-input">
-            <input type="text" id="aiPanelInput" placeholder="Tanya AI...">
-            <button id="aiPanelSend">➤</button>
-        </div>
-    </div>
-
     <!-- Footer -->
     <footer class="main-footer">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h4>Digital Media Indonesia</h4>
-                <p>Sistem Pencarian Utama Terintegrasi</p>
-                <p>prod.enterpro.app</p>
-            </div>
-            <div class="footer-section">
-                <h4>Quick Links</h4>
-                <ul>
-                    <li><a href="#documentation">Dokumentasi</a></li>
-                    <li><a href="#support">Support</a></li>
-                    <li><a href="#api">API</a></li>
-                    <li><a href="#status">Status</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h4>Contact</h4>
-                <p>Email: support@digitalmediaindonesia.com</p>
-                <p>GitHub: digitalmediaindonesia</p>
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-column">
+                        <div class="footer-logo">
+                            <img src="assets/images/logo-white.svg" alt="Digital Media Indonesia">
+                        </div>
+                        <p class="footer-description">
+                            Platform digital terdepan di Indonesia untuk transformasi bisnis 
+                            di era modern.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Facebook">
+                                <svg width="20" height="20" viewBox="0 0 24 24">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <svg width="20" height="20" viewBox="0 0 24 24">
+                                    <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <svg width="20" height="20" viewBox="0 0 24 24">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                    <rect x="2" y="9" width="4" height="12"/>
+                                    <circle cx="4" cy="4" r="2"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <svg width="20" height="20" viewBox="0 0 24 24">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-title">Produk</h4>
+                        <ul class="footer-links">
+                            <li><a href="cloud-platform.html">Cloud Platform</a></li>
+                            <li><a href="ai-studio.html">AI Studio</a></li>
+                            <li><a href="analytics-pro.html">Analytics Pro</a></li>
+                            <li><a href="security-suite.html">Security Suite</a></li>
+                            <li><a href="api-management.html">API Management</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-title">Solusi</h4>
+                        <ul class="footer-links">
+                            <li><a href="enterprise.html">Enterprise</a></li>
+                            <li><a href="sme.html">UKM</a></li>
+                            <li><a href="startup.html">Startup</a></li>
+                            <li><a href="government.html">Pemerintah</a></li>
+                            <li><a href="education.html">Pendidikan</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-title">Sumber Daya</h4>
+                        <ul class="footer-links">
+                            <li><a href="docs.html">Dokumentasi</a></li>
+                            <li><a href="tutorials.html">Tutorial</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="webinars.html">Webinar</a></li>
+                            <li><a href="support.html">Support</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-title">Perusahaan</h4>
+                        <ul class="footer-links">
+                            <li><a href="about.html">Tentang Kami</a></li>
+                            <li><a href="careers.html">Karir</a></li>
+                            <li><a href="press.html">Press</a></li>
+                            <li><a href="contact.html">Kontak</a></li>
+                            <li><a href="partners.html">Mitra</a></li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </div>
+        
         <div class="footer-bottom">
-            <p>&copy; 2024 Digital Media Indonesia. All rights reserved.</p>
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">
+                        &copy; 2024 Digital Media Indonesia. All rights reserved.
+                    </p>
+                    <div class="footer-legal">
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="terms.html">Terms of Service</a>
+                        <a href="cookies.html">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
         </div>
     </footer>
 
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24">
+            <path d="M12 4l-8 8h6v8h4v-8h6z"/>
+        </svg>
+    </button>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chat-widget">
+        <button class="chat-toggle" id="chat-toggle" aria-label="Open Chat">
+            <svg width="24" height="24" viewBox="0 0 24 24">
+                <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/>
+            </svg>
+        </button>
+        <div class="chat-panel" id="chat-panel">
+            <div class="chat-header">
+                <h4>Chat Support</h4>
+                <button class="chat-close" aria-label="Close Chat">
+                    <svg width="20" height="20" viewBox="0 0 24 24">
+                        <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot">
+                    <div class="message-content">
+                        Halo! Ada yang bisa kami bantu?
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Ketik pesan..." id="chat-input-field">
+                <button class="send-btn" id="chat-send">
+                    <svg width="20" height="20" viewBox="0 0 24 24">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
     <!-- Scripts -->
-    <script src="config.js"></script>
-    <script src="utils.js"></script>
-    <script src="api-client.js"></script>
-    <script src="auth.js"></script>
-    <script src="router.js"></script>
-    <script src="state-manager.js"></script>
-    <script src="event-bus.js"></script>
-    <script src="storage.js"></script>
-    <script src="cache.js"></script>
-    <script src="logger.js"></script>
-    <script src="validator.js"></script>
-    <script src="formatter.js"></script>
-    <script src="translator.js"></script>
-    <script src="crypto-utils.js"></script>
-    <script src="http-client.js"></script>
-    <script src="websocket-client.js"></script>
-    <script src="search-engine.js"></script>
-    <script src="ai-client.js"></script>
-    <script src="ai-chat.js"></script>
-    <script src="ai-generate.js"></script>
-    <script src="ai-code.js"></script>
-    <script src="ai-image.js"></script>
-    <script src="ai-voice.js"></script>
-    <script src="cloud-client.js"></script>
-    <script src="cloud-storage.js"></script>
-    <script src="cloud-compute.js"></script>
-    <script src="cloud-network.js"></script>
-    <script src="cloud-database.js"></script>
-    <script src="domain-manager.js"></script>
-    <script src="domain-dns.js"></script>
-    <script src="domain-ssl.js"></script>
-    <script src="vm-manager.js"></script>
-    <script src="vm-console.js"></script>
-    <script src="vm-monitoring.js"></script>
-    <script src="whm-client.js"></script>
-    <script src="whm-accounts.js"></script>
-    <script src="whm-packages.js"></script>
-    <script src="whm-security.js"></script>
-    <script src="traffic-analyzer.js"></script>
-    <script src="traffic-realtime.js"></script>
-    <script src="traffic-ads.js"></script>
-    <script src="traffic-youtube.js"></script>
-    <script src="design-system.js"></script>
-    <script src="bootstrap-components.js"></script>
-    <script src="wordpress-theme.js"></script>
-    <script src="joomla-template.js"></script>
-    <script src="page-builder.js"></script>
-    <script src="content-manager.js"></script>
-    <script src="media-library.js"></script>
-    <script src="code-editor.js"></script>
-    <script src="terminal.js"></script>
-    <script src="api-manager.js"></script>
-    <script src="database-manager.js"></script>
-    <script src="git-client.js"></script>
-    <script src="deploy-client.js"></script>
-    <script src="firewall.js"></script>
-    <script src="ddos-protection.js"></script>
-    <script src="waf.js"></script>
-    <script src="malware-scanner.js"></script>
-    <script src="security-audit.js"></script>
-    <script src="two-factor-auth.js"></script>
-    <script src="settings-manager.js"></script>
-    <script src="notification-manager.js"></script>
-    <script src="billing-client.js"></script>
-    <script src="chart-renderer.js"></script>
-    <script src="ui-components.js"></script>
-    <script src="modal-manager.js"></script>
-    <script src="toast-manager.js"></script>
-    <script src="tooltip-manager.js"></script>
-    <script src="drag-drop.js"></script>
-    <script src="file-uploader.js"></script>
-    <script src="image-editor.js"></script>
-    <script src="video-player.js"></script>
-    <script src="audio-player.js"></script>
-    <script src="pdf-viewer.js"></script>
-    <script src="document-editor.js"></script>
-    <script src="spreadsheet-editor.js"></script>
-    <script src="presentation-editor.js"></script>
-    <script src="calendar.js"></script>
-    <script src="task-manager.js"></script>
-    <script src="project-manager.js"></script>
-    <script src="team-collab.js"></script>
-    <script src="chat-system.js"></script>
-    <script src="email-client.js"></script>
-    <script src="sms-gateway.js"></script>
-    <script src="push-notification.js"></script>
-    <script src="analytics-client.js"></script>
-    <script src="report-generator.js"></script>
-    <script src="export-import.js"></script>
-    <script src="backup-system.js"></script>
-    <script src="restore-system.js"></script>
-    <script src="migration-tool.js"></script>
-    <script src="sync-engine.js"></script>
-    <script src="queue-manager.js"></script>
-    <script src="scheduler.js"></script>
-    <script src="cron-manager.js"></script>
-    <script src="job-runner.js"></script>
-    <script src="worker-pool.js"></script>
-    <script src="load-balancer.js"></script>
-    <script src="rate-limiter.js"></script>
-    <script src="throttle.js"></script>
-    <script src="debounce.js"></script>
-    <script src="retry-handler.js"></script>
-    <script src="error-handler.js"></script>
-    <script src="exception-handler.js"></script>
-    <script src="log-aggregator.js"></script>
-    <script src="monitoring.js"></script>
-    <script src="alerting.js"></script>
-    <script src="health-check.js"></script>
-    <script src="performance-monitor.js"></script>
-    <script src="resource-monitor.js"></script>
-    <script src="network-monitor.js"></script>
-    <script src="disk-monitor.js"></script>
-    <script src="memory-monitor.js"></script>
-    <script src="cpu-monitor.js"></script>
-    <script src="process-monitor.js"></script>
-    <script src="service-monitor.js"></script>
-    <script src="container-monitor.js"></script>
-    <script src="kubernetes-client.js"></script>
-    <script src="docker-client.js"></script>
-    <script src="registry-client.js"></script>
-    <script src="image-builder.js"></script>
-    <script src="container-orchestrator.js"></script>
-    <script src="service-discovery.js"></script>
-    <script src="config-server.js"></script>
-    <script src="feature-flags.js"></script>
-    <script src="ab-testing.js"></script>
-    <script src="experiment-manager.js"></script>
-    <script src="personalization.js"></script>
-    <script src="recommendation-engine.js"></script>
-    <script src="ml-pipeline.js"></script>
-    <script src="data-pipeline.js"></script>
-    <script src="etl-engine.js"></script>
-    <script src="stream-processor.js"></script>
-    <script src="batch-processor.js"></script>
-    <script src="query-engine.js"></script>
-    <script src="index-engine.js"></script>
-    <script src="search-indexer.js"></script>
-    <script src="crawler.js"></script>
-    <script src="scraper.js"></script>
-    <script src="parser.js"></script>
-    <script src="tokenizer.js"></script>
-    <script src="stemmer.js"></script>
-    <script src="lemmatizer.js"></script>
-    <script src="pos-tagger.js"></script>
-    <script src="ner.js"></script>
-    <script src="sentiment-analysis.js"></script>
-    <script src="language-detector.js"></script>
-    <script src="text-classifier.js"></script>
-    <script src="image-classifier.js"></script>
-    <script src="object-detector.js"></script>
-    <script src="face-recognition.js"></script>
-    <script src="ocr.js"></script>
-    <script src="barcode-scanner.js"></script>
-    <script src="qr-generator.js"></script>
-    <script src="payment-gateway.js"></script>
-    <script src="invoice-generator.js"></script>
-    <script src="subscription-manager.js"></script>
-    <script src="tax-calculator.js"></script>
-    <script src="currency-converter.js"></script>
-    <script src="geo-location.js"></script>
-    <script src="map-renderer.js"></script>
-    <script src="route-planner.js"></script>
-    <script src="distance-calculator.js"></script>
-    <script src="weather-client.js"></script>
-    <script src="news-aggregator.js"></script>
-    <script src="social-media.js"></script>
-    <script src="oauth-client.js"></script>
-    <script src="jwt-handler.js"></script>
-    <script src="session-manager.js"></script>
-    <script src="cookie-manager.js"></script>
-    <script src="local-storage.js"></script>
-    <script src="indexed-db.js"></script>
-    <script src="service-worker.js"></script>
-    <script src="pwa-manager.js"></script>
-    <script src="offline-manager.js"></script>
-    <script src="sync-manager.js"></script>
-    <script src="update-manager.js"></script>
-    <script src="version-checker.js"></script>
-    <script src="changelog.js"></script>
-    <script src="feedback-collector.js"></script>
-    <script src="survey-manager.js"></script>
-    <script src="rating-system.js"></script>
-    <script src="review-manager.js"></script>
-    <script src="ticket-system.js"></script>
-    <script src="knowledge-base.js"></script>
-    <script src="faq-manager.js"></script>
-    <script src="tutorial-manager.js"></script>
-    <script src="onboarding.js"></script>
-    <script src="help-center.js"></script>
-    <script src="documentation.js"></script>
-    <script src="api-docs.js"></script>
-    <script src="sdk-generator.js"></script>
-    <script src="cli-tool.js"></script>
-    <script src="gui-builder.js"></script>
-    <script src="form-builder.js"></script>
-    <script src="report-builder.js"></script>
-    <script src="dashboard-builder.js"></script>
-    <script src="widget-manager.js"></script>
-    <script src="plugin-manager.js"></script>
-    <script src="extension-manager.js"></script>
-    <script src="theme-manager.js"></script>
-    <script src="template-engine.js"></script>
-    <script src="renderer.js"></script>
-    <script src="compiler.js"></script>
-    <script src="bundler.js"></script>
-    <script src="minifier.js"></script>
-    <script src="optimizer.js"></script>
-    <script src="linter.js"></script>
-    <script src="formatter-js.js"></script>
-    <script src="test-runner.js"></script>
-    <script src="coverage.js"></script>
-    <script src="benchmark.js"></script>
-    <script src="profiler.js"></script>
-    <script src="debugger.js"></script>
-    <script src="inspector.js"></script>
-    <script src="console.js"></script>
-    <script src="repl.js"></script>
-    <script src="notebook.js"></script>
-    <script src="playground.js"></script>
-    <script src="sandbox.js"></script>
-    <script src="isolated-vm.js"></script>
-    <script src="security-scanner.js"></script>
-    <script src="vulnerability-checker.js"></script>
-    <script src="compliance-checker.js"></script>
-    <script src="gdpr-manager.js"></script>
-    <script src="privacy-manager.js"></script>
-    <script src="consent-manager.js"></script>
-    <script src="cookie-consent.js"></script>
-    <script src="accessibility.js"></script>
-    <script src="i18n.js"></script>
-    <script src="rtl-support.js"></script>
-    <script src="responsive.js"></script>
-    <script src="mobile-detect.js"></script>
-    <script src="device-detect.js"></script>
-    <script src="browser-detect.js"></script>
-    <script src="feature-detect.js"></script>
-    <script src="polyfill.js"></script>
-    <script src="shim.js"></script>
-    <script src="compat.js"></script>
-    <script src="legacy.js"></script>
-    <script src="modern.js"></script>
-    <script src="future.js"></script>
-    <script src="experimental.js"></script>
-    <script src="beta.js"></script>
-    <script src="alpha.js"></script>
-    <script src="dev.js"></script>
-    <script src="staging.js"></script>
-    <script src="production.js"></script>
-    <script src="main.js"></script>
-    <script src="app.js"></script>
+    <script src="assets/js/core.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/navigation.js"></script>
+    <script src="assets/js/slider.js"></script>
+    <script src="assets/js/search.js"></script>
+    <script src="assets/js/chat.js"></script>
+    <script src="assets/js/analytics.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>

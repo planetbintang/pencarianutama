@@ -1,0 +1,86 @@
+---
+name: "📋 Installation Issue"
+description: "Report problems with installation or setup"
+title: "[INSTALL] "
+labels: ["installation", "needs-triage"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 🔧 Installation Support
+        Let us help you get Kernel App Launcher running!
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: "💻 Operating System"
+      description: "Which OS are you installing on?"
+      options:
+        - "Ubuntu/Debian"
+        - "CentOS/RHEL"
+        - "Fedora"
+        - "macOS"
+        - "Windows (WSL)"
+        - "Other Linux"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: "📦 System Version"
+      description: "Your OS version"
+      placeholder: "e.g., Ubuntu 22.04, macOS 14.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "👣 Installation Steps Taken"
+      description: "What commands did you run?"
+      placeholder: |
+        1. git clone ...
+        2. ./scripts/setup-complete.sh
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: error
+    attributes:
+      label: "❌ Error Messages"
+      description: "What errors did you encounter?"
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "📋 Full Logs"
+      description: "Paste complete installation logs"
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "✅ Pre-flight Checklist"
+      options:
+        - label: "Python 3.x is installed"
+          required: false
+        - label: "Port 8443 is available"
+          required: false
+        - label: "Running as root/sudo"
+          required: false
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: "📜 Code of Conduct"
+      options:
+        - label: "I agree to follow the project's Code of Conduct"
+          required: true

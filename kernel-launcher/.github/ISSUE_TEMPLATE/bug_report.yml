@@ -1,0 +1,84 @@
+---
+name: "🐛 Bug Report"
+description: "Report a bug or issue in the Kernel App Launcher system"
+title: "[BUG] "
+labels: ["bug", "needs-triage"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 🙏 Thank you for reporting an issue!
+        Please fill out the details below to help us diagnose and fix the problem.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: "📦 Affected Component"
+      description: "Which part of the system is affected?"
+      options:
+        - "DNS Configuration"
+        - "HTTPS Server"
+        - "SSL Certificates"
+        - "Web Interface"
+        - "Setup Scripts"
+        - "GitHub Actions"
+        - "Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "📝 Description"
+      description: "Clearly describe what the bug is"
+      placeholder: "A clear and concise description of the bug..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "🔄 Steps to Reproduce"
+      description: "How can we reproduce this issue?"
+      placeholder: |
+        1. Run './scripts/setup-complete.sh'
+        2. Navigate to 'https://localhost:8443'
+        3. See error...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "✅ Expected Behavior"
+      description: "What should happen instead?"
+      placeholder: "A clear description of what you expected to happen..."
+    validations:
+      required: true
+
+  - type: input
+    id: system
+    attributes:
+      label: "💻 System Information"
+      description: "Your operating system and environment"
+      placeholder: "e.g., Ubuntu 22.04, Python 3.10, Chrome 120"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "📋 Logs & Error Messages"
+      description: "Paste any relevant logs or error messages"
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: "📜 Code of Conduct"
+      options:
+        - label: "I agree to follow the project's Code of Conduct"
+          required: true

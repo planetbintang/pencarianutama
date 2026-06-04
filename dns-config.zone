@@ -1,0 +1,40 @@
+# DNS Configuration for Kernel App Launcher System
+# Domain: kernel-app-launcher.local
+
+$TTL 86400
+@   IN  SOA ns1.kernel-app-launcher.local. admin.kernel-app-launcher.local. (
+            2024010101  ; Serial
+            3600        ; Refresh
+            1800        ; Retry
+            604800      ; Expire
+            86400       ; Minimum TTL
+)
+
+; Name Servers
+@       IN  NS      ns1.kernel-app-launcher.local.
+@       IN  NS      ns2.kernel-app-launcher.local.
+
+; A Records - Primary Hosts
+ns1         IN  A       192.168.1.10
+ns2         IN  A       192.168.1.11
+kernel      IN  A       192.168.1.20
+launcher    IN  A       192.168.1.21
+app-server  IN  A       192.168.1.22
+
+; CNAME Records - Service Aliases
+www             IN  CNAME   kernel.kernel-app-launcher.local.
+api             IN  CNAME   launcher.kernel-app-launcher.local.
+apps            IN  CNAME   app-server.kernel-app-launcher.local.
+service         IN  CNAME   api.kernel-app-launcher.local.
+portal          IN  CNAME   www.kernel-app-launcher.local.
+dashboard       IN  CNAME   apps.kernel-app-launcher.local.
+integration     IN  CNAME   launcher.kernel-app-launcher.local.
+host            IN  CNAME   kernel.kernel-app-launcher.local.
+
+; MX Records for Email
+@       IN  MX  10  mail.kernel-app-launcher.local.
+mail        IN  A       192.168.1.30
+
+; TXT Records
+@       IN  TXT     "v=spf1 mx -all"
+_dmarc      IN  TXT     "v=DMARC1; p=reject; rua=mailto:admin@kernel-app-launcher.local"

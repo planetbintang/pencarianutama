@@ -1,1 +1,55 @@
-Nothing to output - the change list contains only a source/markdown file (SUMMARY_SYSTEM.md) and no build artifacts, dependencies, or temp files that need to be ignored.
+```php
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+vendor/
+node_modules/
+composer.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PHP specific
+*.php~
+phpunit.xml
+phpunit.xml.dist
+.coverage
+coverage/
+htmlcov/
+
+# Backup and cache
+.backup*
+*.bak
+*.cache
+.cache/
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+*.nib
+```

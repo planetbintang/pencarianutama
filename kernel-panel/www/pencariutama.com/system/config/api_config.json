@@ -1,0 +1,27 @@
+{
+    "module": "Api",
+    "enabled": true,
+    "version": "1.0.58",
+    "priority": 8,
+    "dependencies": ["core", "database"],
+    "settings": {
+        "max_execution_time": 300,
+        "memory_limit": "512M",
+        "log_level": "info",
+        "cache_enabled": true,
+        "debug_mode": false
+    },
+    "routes": [
+        "/api/index",
+        "/api/create",
+        "/api/edit/{id}",
+        "/api/delete/{id}"
+    ],
+    "permissions": {
+        "admin": ["read", "write", "delete"],
+        "user": ["read"],
+        "guest": []
+    },
+    "created_at": "2026-06-04T08:18:40.585505",
+    "updated_at": "2026-06-04T08:18:40.585507"
+}

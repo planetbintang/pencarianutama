@@ -1,0 +1,27 @@
+{
+    "module": "Mail",
+    "enabled": true,
+    "version": "1.0.70",
+    "priority": 2,
+    "dependencies": ["core", "database"],
+    "settings": {
+        "max_execution_time": 300,
+        "memory_limit": "512M",
+        "log_level": "info",
+        "cache_enabled": true,
+        "debug_mode": false
+    },
+    "routes": [
+        "/mail/index",
+        "/mail/create",
+        "/mail/edit/{id}",
+        "/mail/delete/{id}"
+    ],
+    "permissions": {
+        "admin": ["read", "write", "delete"],
+        "user": ["read"],
+        "guest": []
+    },
+    "created_at": "2026-06-04T08:18:40.585261",
+    "updated_at": "2026-06-04T08:18:40.585263"
+}

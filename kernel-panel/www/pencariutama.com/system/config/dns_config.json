@@ -1,0 +1,27 @@
+{
+    "module": "Dns",
+    "enabled": true,
+    "version": "1.0.54",
+    "priority": 9,
+    "dependencies": ["core", "database"],
+    "settings": {
+        "max_execution_time": 300,
+        "memory_limit": "512M",
+        "log_level": "info",
+        "cache_enabled": true,
+        "debug_mode": false
+    },
+    "routes": [
+        "/dns/index",
+        "/dns/create",
+        "/dns/edit/{id}",
+        "/dns/delete/{id}"
+    ],
+    "permissions": {
+        "admin": ["read", "write", "delete"],
+        "user": ["read"],
+        "guest": []
+    },
+    "created_at": "2026-06-04T08:18:40.585219",
+    "updated_at": "2026-06-04T08:18:40.585222"
+}

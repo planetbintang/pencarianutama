@@ -1,0 +1,27 @@
+{
+    "module": "Ftp",
+    "enabled": true,
+    "version": "1.0.23",
+    "priority": 7,
+    "dependencies": ["core", "database"],
+    "settings": {
+        "max_execution_time": 300,
+        "memory_limit": "512M",
+        "log_level": "info",
+        "cache_enabled": true,
+        "debug_mode": false
+    },
+    "routes": [
+        "/ftp/index",
+        "/ftp/create",
+        "/ftp/edit/{id}",
+        "/ftp/delete/{id}"
+    ],
+    "permissions": {
+        "admin": ["read", "write", "delete"],
+        "user": ["read"],
+        "guest": []
+    },
+    "created_at": "2026-06-04T08:18:40.585298",
+    "updated_at": "2026-06-04T08:18:40.585300"
+}

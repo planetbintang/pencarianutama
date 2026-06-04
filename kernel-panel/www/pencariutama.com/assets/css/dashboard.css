@@ -1,0 +1,16 @@
+/* Kernel Panel Stylesheet */
+:root {
+    --primary: #2563eb;
+    --secondary: #1e40af;
+    --bg: #f8fafc;
+    --text: #1e293b;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: sans-serif; background: var(--bg); color: var(--text); }
+.navbar { display: flex; justify-content: space-between; padding: 1rem 2rem; background: white; }
+.logo { font-weight: bold; color: var(--primary); }
+.nav-links { display: flex; list-style: none; gap: 2rem; }
+.nav-links a { text-decoration: none; color: var(--text); }
+main { max-width: 1400px; margin: 0 auto; padding: 2rem; }
+.card { background: white; padding: 1.5rem; border-radius: 8px; margin: 1rem 0; }
+.btn { padding: 0.75rem 1.5rem; background: var(--primary); color: white; border: none; border-radius: 6px; cursor: pointer; }

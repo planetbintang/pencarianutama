@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pencarian Utama - Digital Media Indonesia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header dengan Menu Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <h1><i class="fas fa-search"></i> Pencarian Utama</h1>
+            </div>
+            
+            <nav class="main-nav">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">Beranda</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#layanan" class="nav-link">Layanan <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#pencarian" data-tab="pencarian"><i class="fas fa-search"></i> Pencarian</a></li>
+                            <li><a href="#database" data-tab="database"><i class="fas fa-database"></i> Database</a></li>
+                            <li><a href="#analytics" data-tab="analytics"><i class="fas fa-chart-line"></i> Analytics</a></li>
+                            <li><a href="#reports" data-tab="reports"><i class="fas fa-file-alt"></i> Laporan</a></li>
+                            <li><a href="#monitoring" data-tab="monitoring"><i class="fas fa-eye"></i> Monitoring</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#tools" class="nav-link">Tools <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#filemanager" data-tab="filemanager"><i class="fas fa-folder"></i> File Manager</a></li>
+                            <li><a href="#editor" data-tab="editor"><i class="fas fa-edit"></i> Editor</a></li>
+                            <li><a href="#converter" data-tab="converter"><i class="fas fa-exchange-alt"></i> Converter</a></li>
+                            <li><a href="#optimizer" data-tab="optimizer"><i class="fas fa-tachometer-alt"></i> Optimizer</a></li>
+                            <li><a href="#backup" data-tab="backup"><i class="fas fa-save"></i> Backup</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#content" class="nav-link">Konten <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#articles" data-tab="articles"><i class="fas fa-newspaper"></i> Artikel</a></li>
+                            <li><a href="#media" data-tab="media"><i class="fas fa-image"></i> Media</a></li>
+                            <li><a href="#videos" data-tab="videos"><i class="fas fa-video"></i> Video</a></li>
+                            <li><a href="#documents" data-tab="documents"><i class="fas fa-file"></i> Dokumen</a></li>
+                            <li><a href="#gallery" data-tab="gallery"><i class="fas fa-images"></i> Galeri</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#settings" class="nav-link">Pengaturan <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#general" data-tab="general"><i class="fas fa-cog"></i> Umum</a></li>
+                            <li><a href="#security" data-tab="security"><i class="fas fa-shield-alt"></i> Keamanan</a></li>
+                            <li><a href="#notifications" data-tab="notifications"><i class="fas fa-bell"></i> Notifikasi</a></li>
+                            <li><a href="#integrations" data-tab="integrations"><i class="fas fa-plug"></i> Integrasi</a></li>
+                            <li><a href="#advanced" data-tab="advanced"><i class="fas fa-sliders-h"></i> Lanjutan</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#traffic" class="nav-link">Traffic <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#overview" data-tab="traffic-overview"><i class="fas fa-globe"></i> Overview</a></li>
+                            <li><a href="#visitors" data-tab="visitors"><i class="fas fa-users"></i> Pengunjung</a></li>
+                            <li><a href="#sources" data-tab="sources"><i class="fas fa-link"></i> Sumber</a></li>
+                            <li><a href="#pages" data-tab="pages"><i class="fas fa-file-alt"></i> Halaman</a></li>
+                            <li><a href="#realtime" data-tab="realtime"><i class="fas fa-clock"></i> Real-time</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#help" class="nav-link">Bantuan</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button id="theme-toggle" class="btn-icon"><i class="fas fa-moon"></i></button>
+                <button id="user-menu" class="btn-user">
+                    <i class="fas fa-user-circle"></i>
+                    <span id="username-display">User</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <!-- Tab Contents -->
+        <div id="tab-content" class="tab-container">
+            <!-- Home Tab -->
+            <div id="home" class="tab-pane active">
+                <div class="dashboard-grid">
+                    <div class="card stat-card">
+                        <div class="card-icon"><i class="fas fa-search"></i></div>
+                        <div class="card-content">
+                            <h3>Total Pencarian</h3>
+                            <p class="stat-number" id="total-searches">0</p>
+                        </div>
+                    </div>
+                    <div class="card stat-card">
+                        <div class="card-icon"><i class="fas fa-users"></i></div>
+                        <div class="card-content">
+                            <h3>Pengunjung</h3>
+                            <p class="stat-number" id="total-visitors">0</p>
+                        </div>
+                    </div>
+                    <div class="card stat-card">
+                        <div class="card-icon"><i class="fas fa-database"></i></div>
+                        <div class="card-content">
+                            <h3>Data Tersimpan</h3>
+                            <p class="stat-number" id="total-data">0</p>
+                        </div>
+                    </div>
+                    <div class="card stat-card">
+                        <div class="card-icon"><i class="fas fa-clock"></i></div>
+                        <div class="card-content">
+                            <h3>Waktu Aktif</h3>
+                            <p class="stat-number" id="uptime">0h</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="content-section">
+                    <h2>Selamat Datang di Pencarian Utama</h2>
+                    <p>Sistem pencarian terintegrasi dengan dashboard lengkap untuk manajemen konten dan analisis traffic.</p>
+                    
+                    <div class="quick-actions">
+                        <button class="btn btn-primary" onclick="switchTab('pencarian')"><i class="fas fa-search"></i> Cari Sekarang</button>
+                        <button class="btn btn-secondary" onclick="switchTab('filemanager')"><i class="fas fa-folder"></i> File Manager</button>
+                        <button class="btn btn-success" onclick="switchTab('analytics')"><i class="fas fa-chart-line"></i> Lihat Analytics</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Search Tab -->
+            <div id="pencarian" class="tab-pane">
+                <div class="search-container">
+                    <h2><i class="fas fa-search"></i> Pencarian</h2>
+                    <div class="search-box">
+                        <input type="text" id="search-input" placeholder="Masukkan kata kunci pencarian...">
+                        <button class="btn btn-primary" onclick="performSearch()"><i class="fas fa-search"></i> Cari</button>
+                    </div>
+                    <div id="search-results" class="search-results"></div>
+                </div>
+            </div>
+
+            <!-- Database Tab -->
+            <div id="database" class="tab-pane">
+                <h2><i class="fas fa-database"></i> Database</h2>
+                <div class="data-table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Nama</th>
+                                <th>Tipe</th>
+                                <th>Ukuran</th>
+                                <th>Tanggal</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="database-body">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Analytics Tab -->
+            <div id="analytics" class="tab-pane">
+                <h2><i class="fas fa-chart-line"></i> Analytics</h2>
+                <div class="charts-grid">
+                    <div class="chart-container">
+                        <h3>Traffic Harian</h3>
+                        <canvas id="traffic-chart"></canvas>
+                    </div>
+                    <div class="chart-container">
+                        <h3>Statistik Pencarian</h3>
+                        <canvas id="search-chart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reports Tab -->
+            <div id="reports" class="tab-pane">
+                <h2><i class="fas fa-file-alt"></i> Laporan</h2>
+                <div class="reports-list">
+                    <div class="report-item">
+                        <i class="fas fa-file-pdf"></i>
+                        <span>Laporan Bulanan - Januari 2024</span>
+                        <button class="btn btn-sm">Download</button>
+                    </div>
+                    <div class="report-item">
+                        <i class="fas fa-file-excel"></i>
+                        <span>Export Data - Desember 2023</span>
+                        <button class="btn btn-sm">Download</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Monitoring Tab -->
+            <div id="monitoring" class="tab-pane">
+                <h2><i class="fas fa-eye"></i> Monitoring</h2>
+                <div class="monitoring-grid">
+                    <div class="status-card">
+                        <h4>Status Server</h4>
+                        <div class="status-indicator online">Online</div>
+                    </div>
+                    <div class="status-card">
+                        <h4>Database</h4>
+                        <div class="status-indicator online">Aktif</div>
+                    </div>
+                    <div class="status-card">
+                        <h4>API</h4>
+                        <div class="status-indicator online">Berjalan</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- File Manager Tab -->
+            <div id="filemanager" class="tab-pane">
+                <h2><i class="fas fa-folder"></i> File Manager</h2>
+                <div class="file-manager">
+                    <div class="file-toolbar">
+                        <button class="btn btn-primary" onclick="uploadFile()"><i class="fas fa-upload"></i> Upload</button>
+                        <button class="btn btn-secondary" onclick="createFolder()"><i class="fas fa-folder-plus"></i> Folder Baru</button>
+                        <button class="btn btn-danger" onclick="deleteSelected()"><i class="fas fa-trash"></i> Hapus</button>
+                    </div>
+                    <div class="file-grid" id="file-grid">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Editor Tab -->
+            <div id="editor" class="tab-pane">
+                <h2><i class="fas fa-edit"></i> Editor</h2>
+                <textarea id="code-editor" class="code-editor" placeholder="Tulis kode atau konten disini..."></textarea>
+                <div class="editor-actions">
+                    <button class="btn btn-primary" onclick="saveContent()"><i class="fas fa-save"></i> Simpan</button>
+                    <button class="btn btn-secondary" onclick="clearEditor()"><i class="fas fa-eraser"></i> Bersihkan</button>
+                </div>
+            </div>
+
+            <!-- Converter Tab -->
+            <div id="converter" class="tab-pane">
+                <h2><i class="fas fa-exchange-alt"></i> Converter</h2>
+                <div class="converter-form">
+                    <select id="convert-type">
+                        <option value="pdf">PDF ke Word</option>
+                        <option value="word">Word ke PDF</option>
+                        <option value="image">Image Converter</option>
+                    </select>
+                    <input type="file" id="convert-file">
+                    <button class="btn btn-primary" onclick="convertFile()">Convert</button>
+                </div>
+            </div>
+
+            <!-- Optimizer Tab -->
+            <div id="optimizer" class="tab-pane">
+                <h2><i class="fas fa-tachometer-alt"></i> Optimizer</h2>
+                <div class="optimizer-controls">
+                    <button class="btn btn-primary" onclick="optimizeSite()">Optimize Site</button>
+                    <button class="btn btn-secondary" onclick="clearCache()">Clear Cache</button>
+                    <button class="btn btn-success" onclick="minifyFiles()">Minify Files</button>
+                </div>
+            </div>
+
+            <!-- Backup Tab -->
+            <div id="backup" class="tab-pane">
+                <h2><i class="fas fa-save"></i> Backup</h2>
+                <div class="backup-options">
+                    <button class="btn btn-primary" onclick="createBackup()">Create Backup</button>
+                    <button class="btn btn-secondary" onclick="restoreBackup()">Restore Backup</button>
+                    <button class="btn btn-success" onclick="scheduleBackup()">Schedule Backup</button>
+                </div>
+            </div>
+
+            <!-- Articles Tab -->
+            <div id="articles" class="tab-pane">
+                <h2><i class="fas fa-newspaper"></i> Artikel</h2>
+                <div class="articles-list" id="articles-list">
+                </div>
+            </div>
+
+            <!-- Media Tab -->
+            <div id="media" class="tab-pane">
+                <h2><i class="fas fa-image"></i> Media</h2>
+                <div class="media-gallery" id="media-gallery">
+                </div>
+            </div>
+
+            <!-- Videos Tab -->
+            <div id="videos" class="tab-pane">
+                <h2><i class="fas fa-video"></i> Video</h2>
+                <div class="video-list" id="video-list">
+                </div>
+            </div>
+
+            <!-- Documents Tab -->
+            <div id="documents" class="tab-pane">
+                <h2><i class="fas fa-file"></i> Dokumen</h2>
+                <div class="documents-list" id="documents-list">
+                </div>
+            </div>
+
+            <!-- Gallery Tab -->
+            <div id="gallery" class="tab-pane">
+                <h2><i class="fas fa-images"></i> Galeri</h2>
+                <div class="gallery-grid" id="gallery-grid">
+                </div>
+            </div>
+
+            <!-- General Settings Tab -->
+            <div id="general" class="tab-pane">
+                <h2><i class="fas fa-cog"></i> Pengaturan Umum</h2>
+                <form class="settings-form">
+                    <div class="form-group">
+                        <label>Nama Situs</label>
+                        <input type="text" value="Pencarian Utama">
+                    </div>
+                    <div class="form-group">
+                        <label>Deskripsi</label>
+                        <textarea>Sistem pencarian terintegrasi</textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Simpan Perubahan</button>
+                </form>
+            </div>
+
+            <!-- Security Tab -->
+            <div id="security" class="tab-pane">
+                <h2><i class="fas fa-shield-alt"></i> Keamanan</h2>
+                <div class="security-settings">
+                    <div class="setting-item">
+                        <label>Two-Factor Authentication</label>
+                        <input type="checkbox" checked>
+                    </div>
+                    <div class="setting-item">
+                        <label>Login Attempts Limit</label>
+                        <input type="number" value="5">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notifications Tab -->
+            <div id="notifications" class="tab-pane">
+                <h2><i class="fas fa-bell"></i> Notifikasi</h2>
+                <div class="notification-settings">
+                    <div class="setting-item">
+                        <label>Email Notifications</label>
+                        <input type="checkbox" checked>
+                    </div>
+                    <div class="setting-item">
+                        <label>Push Notifications</label>
+                        <input type="checkbox">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Integrations Tab -->
+            <div id="integrations" class="tab-pane">
+                <h2><i class="fas fa-plug"></i> Integrasi</h2>
+                <div class="integrations-list">
+                    <div class="integration-item">
+                        <i class="fab fa-google"></i>
+                        <span>Google Analytics</span>
+                        <input type="checkbox" checked>
+                    </div>
+                    <div class="integration-item">
+                        <i class="fab fa-facebook"></i>
+                        <span>Facebook Pixel</span>
+                        <input type="checkbox">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advanced Settings Tab -->
+            <div id="advanced" class="tab-pane">
+                <h2><i class="fas fa-sliders-h"></i> Pengaturan Lanjutan</h2>
+                <div class="advanced-settings">
+                    <div class="setting-item">
+                        <label>Debug Mode</label>
+                        <input type="checkbox">
+                    </div>
+                    <div class="setting-item">
+                        <label>Cache TTL (seconds)</label>
+                        <input type="number" value="3600">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Traffic Overview Tab -->
+            <div id="traffic-overview" class="tab-pane">
+                <h2><i class="fas fa-globe"></i> Traffic Overview</h2>
+                <div class="traffic-stats">
+                    <div class="stat-box">
+                        <h4>Total Page Views</h4>
+                        <p id="page-views">0</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>Unique Visitors</h4>
+                        <p id="unique-visitors">0</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4>Bounce Rate</h4>
+                        <p id="bounce-rate">0%</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visitors Tab -->
+            <div id="visitors" class="tab-pane">
+                <h2><i class="fas fa-users"></i> Pengunjung</h2>
+                <div class="visitors-table">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>IP</th>
+                                <th>Lokasi</th>
+                                <th>Browser</th>
+                                <th>Waktu</th>
+                            </tr>
+                        </thead>
+                        <tbody id="visitors-body">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Sources Tab -->
+            <div id="sources" class="tab-pane">
+                <h2><i class="fas fa-link"></i> Sumber Traffic</h2>
+                <div class="sources-chart">
+                    <canvas id="sources-canvas"></canvas>
+                </div>
+            </div>
+
+            <!-- Pages Tab -->
+            <div id="pages" class="tab-pane">
+                <h2><i class="fas fa-file-alt"></i> Statistik Halaman</h2>
+                <div class="pages-list" id="pages-list">
+                </div>
+            </div>
+
+            <!-- Real-time Tab -->
+            <div id="realtime" class="tab-pane">
+                <h2><i class="fas fa-clock"></i> Real-time Traffic</h2>
+                <div class="realtime-display">
+                    <div class="live-counter">
+                        <h4>Pengunjung Online</h4>
+                        <p id="online-count">0</p>
+                    </div>
+                    <div class="live-activity" id="live-activity">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Help Tab -->
+            <div id="help" class="tab-pane">
+                <h2><i class="fas fa-question-circle"></i> Bantuan</h2>
+                <div class="help-content">
+                    <h3>Panduan Penggunaan</h3>
+                    <p>Gunakan menu navigasi di atas untuk mengakses berbagai fitur sistem.</p>
+                    <h3>FAQ</h3>
+                    <div class="faq-item">
+                        <h4>Bagaimana cara melakukan pencarian?</h4>
+                        <p>Klik menu Layanan > Pencarian, lalu masukkan kata kunci.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Bagaimana cara mengelola file?</h4>
+                        <p>Klik menu Tools > File Manager untuk mengelola file Anda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- User Menu Dropdown -->
+    <div id="user-dropdown" class="user-dropdown">
+        <div class="user-info">
+            <i class="fas fa-user-circle"></i>
+            <span id="dropdown-username">User</span>
+        </div>
+        <hr>
+        <a href="#" onclick="showAdminPanel()"><i class="fas fa-admin"></i> Admin Panel</a>
+        <a href="#" onclick="showProfile()"><i class="fas fa-user"></i> Profil</a>
+        <a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Logout</a>
+    </div>
+
+    <!-- Admin Panel Modal -->
+    <div id="admin-panel" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeAdminPanel()">&times;</span>
+            <h2><i class="fas fa-user-shield"></i> Admin Panel</h2>
+            <div class="admin-tabs">
+                <button class="admin-tab active" onclick="showAdminTab('users')">Users</button>
+                <button class="admin-tab" onclick="showAdminTab('system')">System</button>
+                <button class="admin-tab" onclick="showAdminTab('logs')">Logs</button>
+            </div>
+            <div id="admin-users" class="admin-tab-content active">
+                <h3>Manajemen User</h3>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>User</th>
+                            <th>Role</th>
+                            <th>Status</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-users-body">
+                    </tbody>
+                </table>
+            </div>
+            <div id="admin-system" class="admin-tab-content">
+                <h3>System Settings</h3>
+                <div class="system-controls">
+                    <button class="btn btn-primary" onclick="restartServer()">Restart Server</button>
+                    <button class="btn btn-warning" onclick="clearLogs()">Clear Logs</button>
+                    <button class="btn btn-danger" onclick="resetSystem()">Reset System</button>
+                </div>
+            </div>
+            <div id="admin-logs" class="admin-tab-content">
+                <h3>System Logs</h3>
+                <div class="logs-container" id="logs-container">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

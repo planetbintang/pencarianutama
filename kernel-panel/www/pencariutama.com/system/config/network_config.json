@@ -1,0 +1,27 @@
+{
+    "module": "Network",
+    "enabled": true,
+    "version": "1.0.57",
+    "priority": 4,
+    "dependencies": ["core", "database"],
+    "settings": {
+        "max_execution_time": 300,
+        "memory_limit": "512M",
+        "log_level": "info",
+        "cache_enabled": true,
+        "debug_mode": false
+    },
+    "routes": [
+        "/network/index",
+        "/network/create",
+        "/network/edit/{id}",
+        "/network/delete/{id}"
+    ],
+    "permissions": {
+        "admin": ["read", "write", "delete"],
+        "user": ["read"],
+        "guest": []
+    },
+    "created_at": "2026-06-04T08:18:40.585084",
+    "updated_at": "2026-06-04T08:18:40.585086"
+}

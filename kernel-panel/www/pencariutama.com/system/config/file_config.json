@@ -1,0 +1,27 @@
+{
+    "module": "File",
+    "enabled": true,
+    "version": "1.0.67",
+    "priority": 10,
+    "dependencies": ["core", "database"],
+    "settings": {
+        "max_execution_time": 300,
+        "memory_limit": "512M",
+        "log_level": "info",
+        "cache_enabled": true,
+        "debug_mode": false
+    },
+    "routes": [
+        "/file/index",
+        "/file/create",
+        "/file/edit/{id}",
+        "/file/delete/{id}"
+    ],
+    "permissions": {
+        "admin": ["read", "write", "delete"],
+        "user": ["read"],
+        "guest": []
+    },
+    "created_at": "2026-06-04T08:18:40.585003",
+    "updated_at": "2026-06-04T08:18:40.585006"
+}

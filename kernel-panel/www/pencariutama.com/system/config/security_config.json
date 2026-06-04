@@ -1,0 +1,27 @@
+{
+    "module": "Security",
+    "enabled": true,
+    "version": "1.0.95",
+    "priority": 4,
+    "dependencies": ["core", "database"],
+    "settings": {
+        "max_execution_time": 300,
+        "memory_limit": "512M",
+        "log_level": "info",
+        "cache_enabled": true,
+        "debug_mode": false
+    },
+    "routes": [
+        "/security/index",
+        "/security/create",
+        "/security/edit/{id}",
+        "/security/delete/{id}"
+    ],
+    "permissions": {
+        "admin": ["read", "write", "delete"],
+        "user": ["read"],
+        "guest": []
+    },
+    "created_at": "2026-06-04T08:18:40.585122",
+    "updated_at": "2026-06-04T08:18:40.585124"
+}

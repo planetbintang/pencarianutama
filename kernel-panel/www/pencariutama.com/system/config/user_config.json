@@ -1,0 +1,27 @@
+{
+    "module": "User",
+    "enabled": true,
+    "version": "1.0.55",
+    "priority": 10,
+    "dependencies": ["core", "database"],
+    "settings": {
+        "max_execution_time": 300,
+        "memory_limit": "512M",
+        "log_level": "info",
+        "cache_enabled": true,
+        "debug_mode": false
+    },
+    "routes": [
+        "/user/index",
+        "/user/create",
+        "/user/edit/{id}",
+        "/user/delete/{id}"
+    ],
+    "permissions": {
+        "admin": ["read", "write", "delete"],
+        "user": ["read"],
+        "guest": []
+    },
+    "created_at": "2026-06-04T08:18:40.584921",
+    "updated_at": "2026-06-04T08:18:40.584930"
+}

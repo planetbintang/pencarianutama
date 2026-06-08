@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kernel App Launcher - Sistem terintegrasi DNS, HTTPS, dan multi-domain untuk development lokal">
+    <meta name="keywords" content="kernel launcher, local development, https, dns, application server">
+    <meta name="author" content="Digital Media Indonesia">
+    <title>🚀 Kernel App Launcher - Sistem Terintegrasi</title>
+    <link rel="canonical" href="https://digitalmediaindonesia.github.io/pencarianutama/">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75' fill='%23667eea'>🚀</text></svg>">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        :root {
+            --primary: #667eea;
+            --secondary: #764ba2;
+            --accent: #4CAF50;
+            --danger: #FF6B6B;
+            --light: #f8f9fa;
+            --dark: #1a1a1a;
+            --border: #e0e0e0;
+        }
+        
+        html { scroll-behavior: smooth; }
+        
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+            background: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 100;
+        }
+        
+        .navbar {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            text-decoration: none;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: var(--dark);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 0.6rem 1.5rem;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            text-decoration: none;
+            font-weight: 500;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+        
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            animation: slideDown 0.8s ease-out;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+        
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .btn-secondary {
+            background: white;
+            color: var(--primary);
+            padding: 0.7rem 2rem;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .btn-secondary:hover {
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transform: translateY(-2px);
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        /* Features Section */
+        .features {
+            padding: 4rem 2rem;
+            background: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--dark);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .feature-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            color: var(--primary);
+        }
+        
+        .feature-card p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        
+        /* Domains Section */
+        .domains {
+            padding: 4rem 2rem;
+            background: var(--light);
+        }
+        
+        .domains-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+        
+        .domain-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+            transition: all 0.3s;
+        }
+        
+        .domain-card:hover {
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transform: translateX(5px);
+        }
+        
+        .domain-card .emoji {
+            font-size: 1.5rem;
+            margin-right: 0.5rem;
+        }
+        
+        /* Code Section */
+        .quickstart {
+            padding: 4rem 2rem;
+            background: white;
+        }
+        
+        .code-block {
+            background: var(--dark);
+            color: #0f0;
+            padding: 1.5rem;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            margin: 1rem 0;
+        }
+        
+        /* Status Table */
+        .status-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+        }
+        
+        .status-table thead {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .status-table th,
+        .status-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .status-table tbody tr:hover {
+            background: var(--light);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .hero p { font-size: 1rem; }
+            .hero-buttons { flex-direction: column; }
+            .nav-links { display: none; }
+            .section-title { font-size: 1.8rem; }
+            .status-table { font-size: 0.85rem; }
+            .status-table th,
+            .status-table td { padding: 0.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="navbar">
+            <a href="#" class="logo">🚀 Kernel Launcher</a>
+            <ul class="nav-links">
+                <li><a href="#features">Fitur</a></li>
+                <li><a href="#domains">Domain</a></li>
+                <li><a href="#quickstart">Quick Start</a></li>
+                <li><a href="#tech">Teknologi</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>🚀 Kernel App Launcher</h1>
+            <p>Sistem terintegrasi DNS • HTTPS • Multi-Domain • Browser App</p>
+            <p style="font-size: 0.95rem; opacity: 0.85;">Solusi development lokal yang powerful seperti XAMPP dengan setup otomatis</p>
+            <div class="hero-buttons">
+                <a href="#quickstart" class="btn-primary">Mulai Sekarang</a>
+                <a href="https://github.com/digitalmediaindonesia/pencarianutama" class="btn-secondary">View Repository</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">✨ Fitur Unggulan</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>HTTPS Otomatis</h3>
+                    <p>Sertifikat SSL self-signed yang langsung terinstall. Setup sekali, gunakan selamanya.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Multi-Domain</h3>
+                    <p>Support semua subdomain *.kernel-launcher.local dengan DNS otomatis.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Quick Launch</h3>
+                    <p>Server aktif dengan satu perintah. Setup cuma perlu 3 menit.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Browser App</h3>
+                    <p>Interface modern yang responsive di semua perangkat dan browser.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>GitHub Integration</h3>
+                    <p>CI/CD automation, issue templates, dan release management otomatis.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🔗</div>
+                    <h3>Jaringan Lokal</h3>
+                    <p>Akses dari perangkat lain dalam satu jaringan WiFi/LAN.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Domains Section -->
+    <section class="domains" id="domains">
+        <div class="container">
+            <h2 class="section-title">🌍 Domain Aktif</h2>
+            <div class="domains-grid">
+                <div class="domain-card">
+                    <span class="emoji">🌐</span> <strong>Main</strong><br>
+                    <code>kernel-launcher.local:8443</code>
+                </div>
+                <div class="domain-card">
+                    <span class="emoji">🌐</span> <strong>WWW</strong><br>
+                    <code>www.kernel-launcher.local:8443</code>
+                </div>
+                <div class="domain-card">
+                    <span class="emoji">⚡</span> <strong>API</strong><br>
+                    <code>api.kernel-launcher.local:8443</code>
+                </div>
+                <div class="domain-card">
+                    <span class="emoji">📱</span> <strong>App</strong><br>
+                    <code>app.kernel-launcher.local:8443</code>
+                </div>
+                <div class="domain-card">
+                    <span class="emoji">🎛️</span> <strong>Dashboard</strong><br>
+                    <code>dashboard.kernel-launcher.local:8443</code>
+                </div>
+                <div class="domain-card">
+                    <span class="emoji">🔧</span> <strong>Admin</strong><br>
+                    <code>admin.kernel-launcher.local:8443</code>
+                </div>
+                <div class="domain-card">
+                    <span class="emoji">📊</span> <strong>Data</strong><br>
+                    <code>data.kernel-launcher.local:8443</code>
+                </div>
+                <div class="domain-card">
+                    <span class="emoji">🚀</span> <strong>Portal</strong><br>
+                    <code>portal.kernel-launcher.local:8443</code>
+                </div>
+                <div class="domain-card">
+                    <span class="emoji">📦</span> <strong>CDN</strong><br>
+                    <code>cdn.kernel-launcher.local:8443</code>
+                </div>
+                <div class="domain-card">
+                    <span class="emoji">⚙️</span> <strong>Static</strong><br>
+                    <code>static.kernel-launcher.local:8443</code>
+                </div>
+                <div class="domain-card">
+                    <span class="emoji">🔌</span> <strong>WebSocket</strong><br>
+                    <code>ws.kernel-launcher.local:8443</code>
+                </div>
+                <div class="domain-card">
+                    <span class="emoji">💾</span> <strong>Wildcard</strong><br>
+                    <code>*.kernel-launcher.local:8443</code>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Quick Start Section -->
+    <section class="quickstart" id="quickstart">
+        <div class="container">
+            <h2 class="section-title">🚀 Quick Start (3 Menit)</h2>
+            
+            <h3>Step 1: Setup Otomatis</h3>
+            <div class="code-block">$ cd /workspace/kernel-launcher
+$ sudo ./scripts/setup-complete.sh</div>
+            
+            <h3>Step 2: Jalankan Server</h3>
+            <div class="code-block">$ ./scripts/start-server.sh
+# atau
+$ python3 ./scripts/https-server.py</div>
+            
+            <h3>Step 3: Buka Browser</h3>
+            <div class="code-block">https://localhost:8443</div>
+            
+            <p style="margin: 2rem 0; padding: 1rem; background: #e8f5e9; border-left: 4px solid var(--accent); border-radius: 4px;">
+                ✅ Server aktif dan siap digunakan dengan HTTPS!
+            </p>
+        </div>
+    </section>
+    
+    <!-- Tech Stack Section -->
+    <section class="features" id="tech">
+        <div class="container">
+            <h2 class="section-title">🛠️ Stack Teknologi</h2>
+            <table class="status-table">
+                <thead>
+                    <tr>
+                        <th>Komponen</th>
+                        <th>Teknologi</th>
+                        <th>Fungsi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>🔒 HTTPS Server</td>
+                        <td>Python 3 + ssl</td>
+                        <td>Web server dengan enkripsi SSL/TLS</td>
+                    </tr>
+                    <tr>
+                        <td>🌐 DNS Resolution</td>
+                        <td>/etc/hosts</td>
+                        <td>Local domain mapping untuk multi-subdomain</td>
+                    </tr>
+                    <tr>
+                        <td>📜 Sertifikat SSL</td>
+                        <td>OpenSSL</td>
+                        <td>Self-signed certificates (365 hari valid)</td>
+                    </tr>
+                    <tr>
+                        <td>🎨 Web Interface</td>
+                        <td>HTML5 + CSS3 + Vanilla JS</td>
+                        <td>Modern responsive dashboard</td>
+                    </tr>
+                    <tr>
+                        <td>🤖 CI/CD</td>
+                        <td>GitHub Actions</td>
+                        <td>Automated workflows & deployment</td>
+                    </tr>
+                    <tr>
+                        <td>📦 Build</td>
+                        <td>tar/gzip</td>
+                        <td>Release packaging & artifacts</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+    
+    <!-- Use Cases Section -->
+    <section class="domains">
+        <div class="container">
+            <h2 class="section-title">🎯 Use Cases</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">💻</div>
+                    <h3>Web Development</h3>
+                    <p>Testing aplikasi web lokal tanpa perlu deploy ke production server.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Demo & Presentasi</h3>
+                    <p>Presentasi aplikasi ke klien dengan domain yang professional.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🎓</div>
+                    <h3>Learning</h3>
+                    <p>Belajar tentang HTTPS, DNS, dan web server concepts.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Prototyping</h3>
+                    <p>Rapid prototyping dan proof of concept untuk ide-ide baru.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Network Sharing</h3>
+                    <p>Berbagi aplikasi dengan tim dalam satu jaringan LAN/WiFi.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Multi-Device Testing</h3>
+                    <p>Testing responsive design dari smartphone, tablet, dan desktop.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="https://github.com/digitalmediaindonesia/pencarianutama" target="_blank">GitHub Repository</a>
+                <a href="https://github.com/digitalmediaindonesia/pencarianutama/issues" target="_blank">Issues & Support</a>
+                <a href="https://github.com/digitalmediaindonesia/pencarianutama/tree/main/kernel-launcher/.github" target="_blank">Documentation</a>
+            </div>
+            <p>🚀 <strong>Kernel App Launcher</strong> - Sistem Terintegrasi untuk Development Lokal</p>
+            <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">
+                Dibuat dengan ❤️ oleh <strong>Digital Media Indonesia</strong> | 
+                <a href="https://github.com/digitalmediaindonesia" target="_blank" style="color: white;">@digitalmediaindonesia</a>
+            </p>
+        </div>
+    </footer>
+    
+    <script>
+        // Smooth scroll untuk anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }
+            });
+        });
+        
+        // Analytics
+        console.log('🚀 Kernel Launcher Documentation Site');
+        console.log('📍 GitHub: https://github.com/digitalmediaindonesia/pencarianutama');
+        console.log('✨ Status: Ready for development!');
+    </script>
+</body>
+</html>
